@@ -1697,78 +1697,263 @@ verificationStatus:"Pending"
 },
 
 "Fenbendazole": {
-    class: "Benzimidazole Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Benzimidazole Anthelmintic",
+
+dogDose:"50 mg/kg",
+
+catDose:"50 mg/kg",
+
+route:"PO",
+
+frequency:"q24h for 3-5 days (depending on indication)",
+
+uses:"Roundworms, hookworms, whipworms, Taenia spp., Giardia (adjunct protocol), lungworms",
+
+sideEffects:"Rare; vomiting, diarrhea, hypersalivation",
+
+contraindications:"Hypersensitivity to benzimidazoles; use under veterinary supervision during pregnancy",
+
+brands:[
+"Panacur",
+"Safe-Guard",
+"Kiwof Plus (combination products)"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
 },
 
 "Albendazole": {
-    class: "Benzimidazole Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Benzimidazole Anthelmintic",
+
+dogDose:"Not Routinely Recommended",
+
+catDose:"Not Routinely Recommended",
+
+route:"PO",
+
+frequency:"N/A",
+
+uses:"Limited extra-label use only under specialist supervision",
+
+sideEffects:"Bone marrow suppression, anemia, leukopenia, vomiting, diarrhea",
+
+contraindications:"Pregnancy, young animals, pre-existing bone marrow disease",
+
+brands:[
+"Zentel",
+"Alben"
+],
+
+source:"Merck Veterinary Manual, Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Not Recommended For Routine Small Animal Use"
+
 },
 
 "Mebendazole": {
-    class: "Benzimidazole Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Benzimidazole Anthelmintic",
+
+dogDose:"Needs Review",
+
+catDose:"Needs Review",
+
+route:"PO",
+
+frequency:"Needs Review",
+
+uses:"Roundworms, hookworms, whipworms",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"Pregnancy, hypersensitivity",
+
+brands:[
+"Vermox"
+],
+
+source:"Limited Small Animal References",
+
+verificationStatus:"Needs Review"
+
 },
 
 "Oxfendazole": {
-    class: "Benzimidazole Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
-}
-,
 
-"Ivermectin": {
-    class: "Macrocyclic Lactone",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/SC",
-    frequency: "Coming Soon"
+class:"Benzimidazole Anthelmintic",
+
+dogDose:"Needs Review",
+
+catDose:"Needs Review",
+
+route:"PO",
+
+frequency:"Needs Review",
+
+uses:"Primarily livestock gastrointestinal nematodes",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Synanthic"
+],
+
+source:"Limited Small Animal References",
+
+verificationStatus:"Needs Review"
+
 },
 
+"Ivermectin": {
+
+class:"Macrocyclic Lactone",
+
+dogDose:"0.2-0.6 mg/kg (indication dependent)",
+
+catDose:"0.2-0.4 mg/kg (indication dependent)",
+
+route:"PO/SC",
+
+frequency:"Single dose or repeated according to indication",
+
+uses:"Sarcoptic mange, demodicosis (extra-label), ear mites, gastrointestinal nematodes, heartworm prevention (low-dose products)",
+
+sideEffects:"Ataxia, hypersalivation, mydriasis, tremors, CNS depression",
+
+contraindications:"MDR1 gene mutation (Collies, Australian Shepherds and related breeds), puppies <6 weeks, hypersensitivity",
+
+brands:[
+"Ivomec",
+"Neomec",
+"Ivercare"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
+},
 "Doramectin": {
-    class: "Macrocyclic Lactone",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "SC/IM",
-    frequency: "Coming Soon"
+
+class:"Macrocyclic Lactone",
+
+dogDose:"0.2-0.6 mg/kg",
+
+catDose:"Not Established",
+
+route:"SC",
+
+frequency:"Repeat every 1-2 weeks as indicated",
+
+uses:"Demodicosis (extra-label), sarcoptic mange",
+
+sideEffects:"Ataxia, tremors, lethargy",
+
+contraindications:"MDR1 mutation, hypersensitivity",
+
+brands:[
+"Dectomax"
+],
+
+source:"Veterinary Literature, Merck Veterinary Manual",
+
+verificationStatus:"Needs Review"
+
 },
 
 "Moxidectin": {
-    class: "Macrocyclic Lactone",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/Topical",
-    frequency: "Coming Soon"
+
+class:"Macrocyclic Lactone",
+
+dogDose:"0.2-0.4 mg/kg (extra-label PO); 2.5 mg/kg topical in combination products",
+
+catDose:"Topical combination products as labeled",
+
+route:"PO/Topical",
+
+frequency:"Monthly (preventive products) or according to indication",
+
+uses:"Heartworm prevention, gastrointestinal nematodes, demodicosis, ear mites, sarcoptic mange",
+
+sideEffects:"Lethargy, vomiting, neurologic signs (overdose)",
+
+contraindications:"Use cautiously in MDR1 mutation dogs",
+
+brands:[
+"Advocate",
+"Advantage Multi"
+],
+
+source:"Merck Veterinary Manual, Product Labels",
+
+verificationStatus:"Verified"
+
 },
 
 "Selamectin": {
-    class: "Macrocyclic Lactone",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "Topical",
-    frequency: "Coming Soon"
+
+class:"Macrocyclic Lactone",
+
+dogDose:"6 mg/kg",
+
+catDose:"6 mg/kg",
+
+route:"Topical",
+
+frequency:"Every 30 days",
+
+uses:"Fleas, ear mites, sarcoptic mange, roundworms, hookworms, heartworm prevention",
+
+sideEffects:"Transient alopecia, pruritus, hypersalivation (rare)",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Revolution",
+"Stronghold"
+],
+
+source:"Merck Veterinary Manual, Product Label",
+
+verificationStatus:"Verified"
+
 },
 
 "Milbemycin Oxime": {
-    class: "Macrocyclic Lactone",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
-}
-,
+
+class:"Macrocyclic Lactone",
+
+dogDose:"0.5 mg/kg (intestinal parasites/heartworm prevention)",
+
+catDose:"2 mg/kg",
+
+route:"PO",
+
+frequency:"Monthly",
+
+uses:"Roundworms, hookworms, whipworms, heartworm prevention; higher extra-label doses for mange",
+
+sideEffects:"Vomiting, diarrhea, lethargy",
+
+contraindications:"Use cautiously in MDR1 mutation dogs",
+
+brands:[
+"Interceptor",
+"Milbemax"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
+},
 
 "Pyrantel Pamoate": {
     class: "Tetrahydropyrimidine Anthelmintic",
@@ -2268,21 +2453,9 @@ verificationStatus:"Verified"
 
 },
 
-"Buprenorphine": {
-    class: "Opioid Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
-},
 
-"Butorphanol": {
-    class: "Opioid Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
-},
+
+
 
 "Morphine": {
 
@@ -2777,11 +2950,32 @@ verificationStatus:"Not Recommended For Small Animal Use"
 },
 
 "Febantel": {
-    class: "Probenzimidazole Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Probenzimidazole Anthelmintic",
+
+dogDose:"10-15 mg/kg",
+
+catDose:"Not Routinely Recommended",
+
+route:"PO",
+
+frequency:"Single dose; repeat as indicated or according to parasite control protocol",
+
+uses:"Roundworms, hookworms, whipworms; commonly used in combination with pyrantel and praziquantel for broad-spectrum deworming",
+
+sideEffects:"Vomiting, diarrhea, hypersalivation, transient anorexia",
+
+contraindications:"Hypersensitivity to benzimidazoles; use cautiously during early pregnancy",
+
+brands:[
+"Drontal Plus",
+"Various Febantel Combination Products"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual, Product Labels",
+
+verificationStatus:"Verified"
+
 },
 
 "Nitazoxanide": {
