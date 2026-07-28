@@ -219,7 +219,6 @@ contraindications:"Known cephalosporin hypersensitivity",
 
 brands:[
 "Monocef",
-"Taxim-O",
 "Rocephin"
 ],
 
@@ -1417,80 +1416,285 @@ verificationStatus:"Verified"
 
 },
 "Ketoconazole": {
-    class: "Azole Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Azole Antifungal",
+
+dogDose:"5-10 mg/kg",
+
+catDose:"5-10 mg/kg",
+
+route:"PO",
+
+frequency:"q12-24h",
+
+uses:"Malassezia dermatitis, dermatophytosis, systemic fungal infections",
+
+sideEffects:"Vomiting, diarrhea, hepatotoxicity",
+
+contraindications:"Liver disease, pregnancy",
+
+brands:[
+"Nizral",
+"Ketostar"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
 },
 
 "Itraconazole": {
-    class: "Azole Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Azole Antifungal",
+
+dogDose:"5 mg/kg",
+
+catDose:"5-10 mg/kg",
+
+route:"PO",
+
+frequency:"q24h",
+
+uses:"Dermatophytosis, blastomycosis, histoplasmosis, cryptococcosis",
+
+sideEffects:"GI upset, hepatotoxicity",
+
+contraindications:"Liver disease",
+
+brands:[
+"Sporanox",
+"Itaspor"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
 },
 
 "Fluconazole": {
-    class: "Azole Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
-},
 
+class:"Azole Antifungal",
+
+dogDose:"5-10 mg/kg",
+
+catDose:"5-10 mg/kg",
+
+route:"PO/IV",
+
+frequency:"q12-24h",
+
+uses:"Cryptococcosis, CNS fungal infections, candidiasis",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Forcan",
+"Zocon"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
+},
 "Voriconazole": {
-    class: "Azole Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
-}
-,
+
+class:"Azole Antifungal",
+
+dogDose:"3-4 mg/kg",
+
+catDose:"Avoid / Use With Extreme Caution",
+
+route:"PO/IV",
+
+frequency:"q12h",
+
+uses:"Aspergillosis, resistant fungal infections",
+
+sideEffects:"Neurological signs, GI upset",
+
+contraindications:"Cats (toxicity concern)",
+
+brands:[
+"Vfend"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
 
 "Amphotericin B": {
-    class: "Polyene Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV",
-    frequency: "Coming Soon"
+
+class:"Polyene Antifungal",
+
+dogDose:"0.5-1 mg/kg",
+
+catDose:"0.5-1 mg/kg",
+
+route:"IV",
+
+frequency:"Per Protocol",
+
+uses:"Severe systemic fungal infections",
+
+sideEffects:"Nephrotoxicity, fever, vomiting",
+
+contraindications:"Renal disease",
+
+brands:[
+"Fungizone"
+],
+
+source:"Merck Veterinary Manual, Plumb's",
+
+verificationStatus:"Verified"
+
+},
+"Nystatin": {
+
+class:"Polyene Antifungal",
+
+dogDose:"50000-150000 IU/kg",
+
+catDose:"100000 IU/kg",
+
+route:"PO/Topical",
+
+frequency:"q8-12h",
+
+uses:"Oral candidiasis, GI fungal infections",
+
+sideEffects:"Rare GI upset",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Mycostatin"
+],
+
+source:"Veterinary Formulary References",
+
+verificationStatus:"Verified"
+
 },
 
-"Nystatin": {
-    class: "Polyene Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/Topical",
-    frequency: "Coming Soon"
-}
-,
-
 "Terbinafine": {
-    class: "Allylamine Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
-}
-,
+
+class:"Allylamine Antifungal",
+
+dogDose:"20-30 mg/kg",
+
+catDose:"20-30 mg/kg",
+
+route:"PO",
+
+frequency:"q24h",
+
+uses:"Dermatophytosis, fungal skin infections",
+
+sideEffects:"Vomiting, anorexia",
+
+contraindications:"Severe liver disease",
+
+brands:[
+"Terbicip",
+"Sebifin"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
 
 "Caspofungin": {
-    class: "Echinocandin Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV",
-    frequency: "Coming Soon"
+
+class:"Echinocandin Antifungal",
+
+dogDose:"1 mg/kg",
+
+catDose:"1 mg/kg",
+
+route:"IV",
+
+frequency:"q24h",
+
+uses:"Invasive candidiasis, resistant fungal infections",
+
+sideEffects:"Fever, vomiting, injection site reactions",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Cancidas"
+],
+
+source:"Veterinary Case Reports, Human Label References",
+
+verificationStatus:"Needs Review"
+
 },
 
 "Micafungin": {
-    class: "Echinocandin Antifungal",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV",
-    frequency: "Coming Soon"
-}
-,
+
+class:"Echinocandin Antifungal",
+
+dogDose:"1-2 mg/kg",
+
+catDose:"1-2 mg/kg",
+
+route:"IV",
+
+frequency:"q24h",
+
+uses:"Candida infections, invasive fungal infections",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Mycamine"
+],
+
+source:"Veterinary Literature References",
+
+verificationStatus:"Needs Review"
+
+},
+"Anidulafungin": {
+
+class:"Echinocandin Antifungal",
+
+dogDose:"Verification Pending",
+
+catDose:"Verification Pending",
+
+route:"IV",
+
+frequency:"q24h",
+
+uses:"Resistant Candida infections",
+
+sideEffects:"Infusion reactions",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Eraxis"
+],
+
+source:"Limited Veterinary References",
+
+verificationStatus:"Pending"
+
+},
 
 "Fenbendazole": {
     class: "Benzimidazole Anthelmintic",
@@ -1626,62 +1830,235 @@ verificationStatus:"Verified"
 ,
 
 "Carprofen": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/SC",
-    frequency: "Coming Soon"
+
+class:"NSAID",
+
+dogDose:"2.2 mg/kg",
+
+catDose:"Not Routinely Recommended",
+
+route:"PO/SC",
+
+frequency:"q12h",
+
+uses:"Osteoarthritis, post-operative pain",
+
+sideEffects:"Vomiting, diarrhea, hepatotoxicity",
+
+contraindications:"Liver disease, GI ulceration",
+
+brands:[
+"Rimadyl",
+"Carodyl"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
 },
 
 "Meloxicam": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/SC",
-    frequency: "Coming Soon"
-},
 
+class:"NSAID",
+
+dogDose:"0.1 mg/kg first dose, then 0.05 mg/kg",
+
+catDose:"0.1 mg/kg",
+
+route:"PO/SC/IV",
+
+frequency:"q24h",
+
+uses:"Pain, inflammation, osteoarthritis, post-operative analgesia",
+
+sideEffects:"Vomiting, diarrhea, GI ulceration",
+
+contraindications:"Renal disease, dehydration, GI ulceration",
+
+brands:[
+"Melonex",
+"Metacam",
+"Melonex Plus"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
+},
+"Piroxicam": {
+
+class:"NSAID",
+
+dogDose:"0.3 mg/kg",
+
+catDose:"0.3 mg/kg",
+
+route:"PO",
+
+frequency:"q24-48h",
+
+uses:"Transitional cell carcinoma, chronic pain, inflammation",
+
+sideEffects:"GI ulceration, vomiting",
+
+contraindications:"Renal disease, GI ulceration",
+
+brands:[
+"Dolonex",
+"Pirox"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
 "Firocoxib": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"COX-2 Selective NSAID",
+
+dogDose:"5 mg/kg",
+
+catDose:"Not Established",
+
+route:"PO",
+
+frequency:"q24h",
+
+uses:"Osteoarthritis, post-operative pain",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"GI ulceration, renal disease",
+
+brands:[
+"Previcox"
+],
+
+source:"Merck Veterinary Manual, Product Label",
+
+verificationStatus:"Verified"
+
 },
 
 "Robenacoxib": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/SC",
-    frequency: "Coming Soon"
+
+class:"COX-2 Selective NSAID",
+
+dogDose:"1-2 mg/kg",
+
+catDose:"1-2 mg/kg",
+
+route:"PO/SC",
+
+frequency:"q24h",
+
+uses:"Pain, inflammation, surgery",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"Severe renal/hepatic disease",
+
+brands:[
+"Onsior"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
+"Ketoprofen": {
+
+class:"NSAID",
+
+dogDose:"1-2 mg/kg",
+
+catDose:"2 mg/kg",
+
+route:"SC/IV/IM",
+
+frequency:"q24h",
+
+uses:"Pain, inflammation, fever",
+
+sideEffects:"GI irritation, vomiting",
+
+contraindications:"GI ulceration, renal disease",
+
+brands:[
+"Ketofen"
+],
+
+source:"Merck Veterinary Manual",
+
+verificationStatus:"Verified",
+ note:"ketoprofen is banned in INDIA  "
+
+
 },
 
-"Ketoprofen": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
-},
+
+   
 
 "Flunixin Meglumine": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV",
-    frequency: "Coming Soon"
+
+class:"NSAID",
+
+dogDose:"0.5-2.2 mg/kg",
+
+catDose:"0.25-1 mg/kg",
+
+route:"IV/IM/PO",
+
+frequency:"q24h",
+
+uses:"Pain, inflammation, fever, endotoxemia",
+
+sideEffects:"GI ulceration, vomiting, renal toxicity",
+
+contraindications:"Renal disease, dehydration, GI ulceration",
+
+brands:[
+"Banamine",
+"Finadyne"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
 },
 
 "Tolfenamic Acid": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/SC",
-    frequency: "Coming Soon"
-}
-,
 
+class:"NSAID",
+
+dogDose:"4 mg/kg",
+
+catDose:"4 mg/kg",
+
+route:"PO/SC",
+
+frequency:"q24h",
+
+uses:"Pain, inflammation, fever",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"GI ulceration",
+
+brands:[
+"Tolfedine"
+],
+
+source:"Veterinary Product Information",
+
+verificationStatus:"Verified"
+
+},
 "Xylazine": {
     class: "Sedative",
     dogDose: "Coming Soon",
@@ -1746,21 +2123,149 @@ verificationStatus:"Verified"
     frequency: "Coming Soon"
 }
 ,
+"Pregabalin": {
+
+class:"Neuropathic Analgesic",
+
+dogDose:"2-4 mg/kg",
+
+catDose:"2-4 mg/kg",
+
+route:"PO",
+
+frequency:"q12h",
+
+uses:"Neuropathic pain, seizure adjunct",
+
+sideEffects:"Sedation, ataxia",
+
+contraindications:"Use cautiously in renal disease",
+
+brands:[
+"Lyrica",
+"Pregalin"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
+"Buprenorphine": {
+
+class:"Partial Opioid Agonist",
+
+dogDose:"0.01-0.02 mg/kg",
+
+catDose:"0.01-0.02 mg/kg",
+
+route:"IV/IM/Buccal",
+
+frequency:"q6-12h",
+
+uses:"Moderate pain, perioperative analgesia",
+
+sideEffects:"Sedation, bradycardia",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Temgesic",
+"Buprenex"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
+},
+"Butorphanol": {
+
+class:"Opioid Agonist-Antagonist",
+
+dogDose:"0.2-0.4 mg/kg",
+
+catDose:"0.2-0.4 mg/kg",
+
+route:"IV/IM/SC",
+
+frequency:"q2-4h",
+
+uses:"Mild to moderate pain, cough suppression, sedation",
+
+sideEffects:"Sedation, respiratory depression",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Torbugesic",
+"Dolorex"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
 
 "Tramadol": {
-    class: "Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Opioid Analgesic",
+
+dogDose:"2-5 mg/kg",
+
+catDose:"1-2 mg/kg",
+
+route:"PO/IV/IM",
+
+frequency:"q8-12h",
+
+uses:"Acute pain, chronic pain, post-operative analgesia",
+
+sideEffects:"Sedation, vomiting, constipation, dysphoria",
+
+contraindications:"Seizure disorders, MAOI therapy",
+
+brands:[
+"Tramal",
+"Ultram",
+"Contramal"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
 },
 
 "Gabapentin": {
-    class: "Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Neuropathic Analgesic",
+
+dogDose:"10-20 mg/kg",
+
+catDose:"5-10 mg/kg",
+
+route:"PO",
+
+frequency:"q8-12h",
+
+uses:"Neuropathic pain, chronic pain, anticonvulsant adjunct",
+
+sideEffects:"Sedation, ataxia",
+
+contraindications:"Use cautiously in renal disease",
+
+brands:[
+"Gabapin",
+"Neurontin",
+"Gabantin"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
 },
 
 "Buprenorphine": {
@@ -1780,19 +2285,60 @@ verificationStatus:"Verified"
 },
 
 "Morphine": {
-    class: "Opioid Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
-},
 
+class:"Pure Opioid Agonist",
+
+dogDose:"0.2-1 mg/kg",
+
+catDose:"0.1-0.3 mg/kg",
+
+route:"IV/IM/SC/Epidural",
+
+frequency:"q4h",
+
+uses:"Severe pain, perioperative analgesia, trauma",
+
+sideEffects:"Sedation, respiratory depression, vomiting, bradycardia",
+
+contraindications:"Respiratory depression, head trauma (use with caution)",
+
+brands:[
+"Duramorph",
+"Morphine Sulfate"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
+},
 "Fentanyl": {
-    class: "Opioid Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/CRI",
-    frequency: "Coming Soon"
+
+class:"Synthetic Opioid",
+
+dogDose:"2-5 µg/kg",
+
+catDose:"2-5 µg/kg",
+
+route:"IV/CRI/Transdermal",
+
+frequency:"CRI or Patch",
+
+uses:"Severe pain, anesthesia, perioperative analgesia",
+
+sideEffects:"Respiratory depression, bradycardia, sedation",
+
+contraindications:"Respiratory compromise",
+
+brands:[
+"Duragesic",
+"Sublimaze"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
 },
 "Amoxicillin + Sulbactam": {
 
@@ -2309,44 +2855,229 @@ verificationStatus:"Not Recommended For Small Animal Use"
     frequency: "Continuous"
 },
 "Deracoxib": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"COX-2 Selective NSAID",
+
+dogDose:"1-2 mg/kg",
+
+catDose:"Not Established",
+
+route:"PO",
+
+frequency:"q24h",
+
+uses:"Osteoarthritis, post-operative pain",
+
+sideEffects:"Vomiting, diarrhea",
+
+contraindications:"GI ulceration, renal disease",
+
+brands:[
+"Deramaxx"
+],
+
+source:"Product Label, Plumb's",
+
+verificationStatus:"Verified"
+
 },
 
 "Mavacoxib": {
-    class: "NSAID",
-    dogDose: "Coming Soon",
-    catDose: "Not Recommended",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"COX-2 Selective NSAID",
+
+dogDose:"2 mg/kg",
+
+catDose:"Not Established",
+
+route:"PO",
+
+frequency:"Monthly",
+
+uses:"Chronic osteoarthritis",
+
+sideEffects:"GI upset",
+
+contraindications:"GI ulceration, renal disease",
+
+brands:[
+"Trocoxil"
+],
+
+source:"EMA Product Information",
+
+verificationStatus:"Verified"
+
 },
 
 "Grapiprant": {
-    class: "EP4 Receptor Antagonist",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"EP4 Receptor Antagonist NSAID",
+
+dogDose:"2 mg/kg",
+
+catDose:"Not Established",
+
+route:"PO",
+
+frequency:"q24h",
+
+uses:"Osteoarthritis pain",
+
+sideEffects:"Vomiting, diarrhea, decreased appetite",
+
+contraindications:"Hypersensitivity",
+
+brands:[
+"Galliprant"
+],
+
+source:"Product Label, Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
+"Aspirin": {
+
+class:"NSAID",
+
+dogDose:"10-25 mg/kg",
+
+catDose:"10 mg/kg",
+
+route:"PO",
+
+frequency:"Dog: q12h | Cat: q48-72h",
+
+uses:"Mild pain, inflammation, antiplatelet therapy, osteoarthritis",
+
+sideEffects:"Vomiting, GI ulceration, melena, anorexia",
+
+contraindications:"GI ulceration, bleeding disorders, renal disease, concurrent NSAID use",
+
+brands:[
+"Disprin",
+"Ecosprin",
+"Aspirin"
+],
+
+source:"Plumb's Veterinary Drug Handbook, Merck Veterinary Manual",
+
+verificationStatus:"Verified"
+
+},
+"Amantadine": {
+
+class:"NMDA Receptor Antagonist",
+
+dogDose:"3-5 mg/kg",
+
+catDose:"3-5 mg/kg",
+
+route:"PO",
+
+frequency:"q24h",
+
+uses:"Chronic pain, osteoarthritis, neuropathic pain (adjunct)",
+
+sideEffects:"GI upset, agitation",
+
+contraindications:"Use cautiously in seizure disorders",
+
+brands:[
+"Symmetrel"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
+"Acetaminophen": {
+
+class:"Non-opioid Analgesic",
+
+dogDose:"10-15 mg/kg",
+
+catDose:"CONTRAINDICATED",
+
+route:"PO",
+
+frequency:"q8-12h",
+
+uses:"Pain, fever (dogs only)",
+
+sideEffects:"Hepatotoxicity, methemoglobinemia",
+
+contraindications:"Cats, liver disease",
+
+brands:[
+"Crocin",
+"Calpol",
+"Dolo 650"
+],
+
+source:"Merck Veterinary Manual, Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
 },
 "Codeine": {
-    class: "Opioid Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+class:"Opioid Analgesic",
+
+dogDose:"1-2 mg/kg",
+
+catDose:"0.5-1 mg/kg",
+
+route:"PO",
+
+frequency:"q6-8h",
+
+uses:"Mild pain, antitussive",
+
+sideEffects:"Sedation, constipation, vomiting",
+
+contraindications:"Respiratory depression",
+
+brands:[
+"Codeine Phosphate"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
 },
 
 "Methadone": {
-    class: "Opioid Analgesic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
-},
 
+class:"Pure Opioid Agonist",
+
+dogDose:"0.2-0.5 mg/kg",
+
+catDose:"0.2-0.4 mg/kg",
+
+route:"IV/IM/SC",
+
+frequency:"q4-6h",
+
+uses:"Moderate to severe pain, perioperative analgesia",
+
+sideEffects:"Sedation, bradycardia, respiratory depression",
+
+contraindications:"Respiratory disease, hypersensitivity",
+
+brands:[
+"Physeptone",
+"Methadone Injection"
+],
+
+source:"Plumb's Veterinary Drug Handbook",
+
+verificationStatus:"Verified"
+
+},
 "Hydromorphone": {
     class: "Opioid Analgesic",
     dogDose: "Coming Soon",

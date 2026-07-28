@@ -2466,6 +2466,10 @@ function showAnalgesics() {
 <button onclick="showDrug('Hydromorphone')">
     Hydromorphone
 </button>
+<button onclick="showDrug('Acetaminophen')">
+    Acetaminophen
+</button>
+
 
     `;
 
@@ -2536,51 +2540,35 @@ function showSedatives() {
 }
 function searchDrug() {
 
-    let search =
-    document.getElementById("drugSearch")
+    let search = document
+    .getElementById("drugSearch")
     .value
-    .toLowerCase();
+    .toLowerCase()
+    .trim();
 
     let result = "";
 
-    for(let drug in drugs){
+    for (let drug in drugs) {
 
-        if(
-            drug.toLowerCase()
-            .includes(search)
-        ){
+        const drugData = drugs[drug];
 
-            result += `
-            <button
-            onclick="showDrug('${drug}')">
+        const drugName =
+        drug.toLowerCase();
 
-            ${drug}
+        const drugClass =
+        (drugData.class || "")
+        .toLowerCase();
 
-            </button>
-            `;
-        }
-    }
+        const brands =
+        (drugData.brands || [])
+        .join(" ")
+        .toLowerCase();
 
-    document.getElementById(
-    "drugResult"
-    ).innerHTML = result;
-
-}
-function searchDrug() {
-
-    let search =
-    document.getElementById("drugSearch")
-    .value
-    .toLowerCase();
-
-    let result = "";
-
-    for(let drug in drugs){
-
-        if(
-            drug.toLowerCase()
-            .includes(search)
-        ){
+        if (
+            drugName.includes(search) ||
+            drugClass.includes(search) ||
+            brands.includes(search)
+        ) {
 
             result += `
 
@@ -2588,9 +2576,8 @@ function searchDrug() {
 
                 <h4>${drug}</h4>
 
-                <p>
-                ${drugs[drug].class}
-                </p>
+                <p><b>Class:</b>
+                ${drugData.class}</p>
 
                 <button
                 onclick="showDrug('${drug}')">
@@ -2602,11 +2589,24 @@ function searchDrug() {
             </div>
 
             `;
+
         }
+
     }
 
-    document.getElementById(
-    "drugResult"
-    ).innerHTML = result;
+    if(result === ""){
+
+        result = `
+        <div class="result-card">
+
+        ❌ No drug found
+
+        </div>
+        `;
+    }
+
+    document
+    .getElementById("drugResult")
+    .innerHTML = result;
 
 }
