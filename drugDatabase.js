@@ -59,6 +59,21 @@ const drugLibrary = {
 
   sedatives: {},
 
+  antiemetics: {},
+  gastrointestinal: {},
+  analgesics: {},
+  opioids: {},
+  cardiovascular: {},
+  emergencyAndAntidotes: {},
+  antineoplastics: {},
+  dermatological: {},
+  ophthalmic: {},
+  otic: {},
+  endocrine: {},
+  reproductiveHormonal: {},
+
+
+
 };
 const drugs = {
 
@@ -1955,64 +1970,180 @@ verificationStatus:"Verified"
 
 },
 
+
 "Pyrantel Pamoate": {
     class: "Tetrahydropyrimidine Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
+
+    dogDose: "5 mg/kg PO (dose basis must match product label)",
+    catDose: "5 mg/kg PO (dose basis must match product label)",
+
     route: "PO",
-    frequency: "Coming Soon"
+    frequency: "Single dose; repeat in 7-14 days when indicated by parasite and product protocol",
+
+    uses: "Roundworms and hookworms; activity depends on parasite species",
+
+    sideEffects: "Vomiting, diarrhea, reduced appetite; adverse effects are generally uncommon",
+
+    contraindications: "Hypersensitivity; use veterinary guidance in debilitated animals and verify age restrictions on the product label",
+
+    brands: [
+        "Nemex",
+        "Drontal (combination products; formulation varies)"
+    ],
+
+    source: "Merck Veterinary Manual — Core Antiparasitic Administration in Shelter Medicine",
+
+    verificationStatus: "Dose basis and local product label require verification"
 },
+
 
 "Pyrantel Tartrate": {
     class: "Tetrahydropyrimidine Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+
+    dogDose: "Not established here — verify species-specific product label",
+    catDose: "Not established here — verify species-specific product label",
+
+    route: "Product dependent",
+    frequency: "Follow the verified product label",
+
+    uses: "Anthelmintic; target parasites depend on formulation and species",
+
+    sideEffects: "Gastrointestinal upset may occur",
+
+    contraindications: "Verify species, age restrictions, formulation and contraindications before use",
+
+    brands: [],
+
+    source: "Species-specific veterinary product label required",
+
+    verificationStatus: "Dose pending verification"
 },
 
 "Morantel": {
     class: "Tetrahydropyrimidine Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
-}
-,
+
+    dogDose: "Not established for routine use",
+    catDose: "Not established for routine use",
+
+    route: "Formulation dependent",
+
+    frequency: "Follow the species-specific product label",
+
+    uses: "Anthelmintic used primarily in livestock; susceptible nematodes depend on species and formulation",
+
+    sideEffects: "May cause gastrointestinal or cholinergic-type adverse effects",
+
+    contraindications: "Do not extrapolate livestock doses to dogs or cats; check product label and withdrawal periods",
+
+    brands: [],
+
+    source: "Veterinary product label and species-specific references required",
+
+    verificationStatus: "Companion-animal dose not verified"
+},
+
 
 "Praziquantel": {
-    class: "Isoquinoline Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO",
-    frequency: "Coming Soon"
+    class: "Pyrazinoisoquinoline Anthelmintic",
+
+    dogDose: "5-12.5 mg/kg PO once for listed canine cestode indications; verify product label",
+    catDose: "Commonly 5 mg/kg PO once for listed cestode indications; verify product label",
+
+    route: "PO; injectable or topical routes are formulation dependent",
+
+    frequency: "Usually single dose for susceptible intestinal tapeworms; indication dependent",
+
+    uses: "Tapeworms including Dipylidium caninum and Taenia spp.; other indications depend on species and protocol",
+
+    sideEffects: "Vomiting, diarrhea, reduced appetite, lethargy or transient discomfort",
+
+    contraindications: "Check minimum age, weight, pregnancy precautions and combination-product ingredients",
+
+    brands: [
+        "Droncit",
+        "Drontal (combination product; formulation varies)"
+    ],
+
+    source: "Merck Veterinary Manual — Tapeworms in Dogs and Cats",
+
+    verificationStatus: "Verify indication, dose and formulation before clinical use"
 },
 
 "Epsiprantel": {
-    class: "Isoquinoline Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
+    class: "Pyrazino-benzazepine Anthelmintic",
+
+    dogDose: "5.5 mg/kg PO once",
+    catDose: "2.75 mg/kg PO once",
+
     route: "PO",
-    frequency: "Coming Soon"
-}
-,
+
+    frequency: "Single dose; retreatment may be needed if reinfection occurs",
+
+    uses: "Tapeworms: Dipylidium caninum and susceptible Taenia species",
+
+    sideEffects: "Generally well tolerated; occasional vomiting may occur",
+
+    contraindications: "Do not use in puppies or kittens under 7 weeks; verify current product label",
+
+    brands: [
+        "Cestex"
+    ],
+
+    source: "Cestex label — DailyMed; US eCFR",
+
+    verificationStatus: "Label-based doses; verify local availability and approved indications"
+},
 
 "Emodepside": {
-    class: "Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "Topical/PO",
-    frequency: "Coming Soon"
+    class: "Cyclooctadepsipeptide Anthelmintic",
+
+    dogDose: "Product-specific; do not use the feline topical dose",
+    catDose: "3 mg/kg topical when used with praziquantel 12 mg/kg in an approved combination product",
+
+    route: "Topical; formulation dependent",
+
+    frequency: "Single application for labelled indications",
+
+    uses: "Feline roundworms, hookworms and tapeworms when used in an approved emodepside-praziquantel combination",
+
+    sideEffects: "Application-site reactions; salivation or vomiting if product is licked or ingested",
+
+    contraindications: "Verify minimum age and weight; check interactions with P-glycoprotein substrates or inhibitors",
+
+    brands: [
+        "Profender",
+        "Dronspot"
+    ],
+
+    source: "US eCFR § 524.775; veterinary product label",
+
+    verificationStatus: "Combination-product dosing; verify local label"
 },
 
 "Nitroscanate": {
-    class: "Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
+    class: "Diphenyl Ether Anthelmintic",
+
+    dogDose: "50 mg/kg PO — verify specific product label",
+    catDose: "Not routinely recommended; dose not established here",
+
     route: "PO",
-    frequency: "Coming Soon"
-}
-,
+
+    frequency: "Follow product-specific dosing instructions",
+
+    uses: "Susceptible gastrointestinal roundworms and tapeworms in dogs",
+
+    sideEffects: "Gastrointestinal adverse effects may occur",
+
+    contraindications: "Do not extrapolate dog dosing to cats; verify age, weight and formulation restrictions",
+
+    brands: [
+        "Lopatol"
+    ],
+
+    source: "Parasitipedia — Nitroscanate",
+
+    verificationStatus: "Verify local product label before use"
+},
 
 "Carprofen": {
 
@@ -2245,69 +2376,165 @@ verificationStatus:"Verified"
 
 },
 "Xylazine": {
-    class: "Sedative",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
+    class: "Alpha-2 Adrenergic Receptor Agonist",
+
+    dogDose: "0.2-0.5 mg/kg IV or IM — protocol dependent",
+    catDose: "0.2-0.5 mg/kg IV or IM — protocol dependent",
+
+    route: "IV, IM; other routes only under a specific protocol",
+
+    frequency: "Single dose; reassess sedation and cardiorespiratory status before any repeat",
+
+    uses: "Sedation, chemical restraint and analgesia as part of veterinary protocols",
+
+    sideEffects: "Bradycardia, vomiting, reduced cardiac output, respiratory depression and altered blood pressure",
+
+    contraindications: "Use caution in cardiovascular disease, shock, respiratory compromise and debilitated patients; assess pregnancy and concurrent drugs",
+
+    brands: [
+        "Rompun"
+    ],
+
+    source: "WSAVA Global Small Animal Dental Guidelines",
+
+    verificationStatus: "Reference-based range; select dose according to species, protocol and patient condition"
 },
 
 "Diazepam": {
     class: "Benzodiazepine",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/PO",
-    frequency: "Coming Soon"
-},
+
+    dogDose: "0.2-0.5 mg/kg IV for selected sedation or premedication protocols",
+    catDose: "0.2-0.5 mg/kg IV for selected sedation or premedication protocols",
+
+    route: "IV; IM absorption is unreliable",
+
+    frequency: "Single dose or protocol-specific repeat; monitor response",
+
+    uses: "Anxiolysis, muscle relaxation, anticonvulsant therapy and anesthetic induction adjunct",
+
+    sideEffects: "Sedation, ataxia, paradoxical excitation and agitation",
+
+    contraindications: "Use caution in hepatic disease and respiratory compromise; oral diazepam has been associated with severe hepatic reactions in cats",
+
+    brands: [
+        "Valium"
+    ],
+
+    source: "Merck Veterinary Manual; WSAVA Global Small Animal Dental Guidelines",
+
+    verificationStatus: "Indication-specific dose; verify the relevant clinical protocol"
+}, 
+
 
 "Midazolam": {
-    class: "Benzodiazepine",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
+    class: "Short-Acting Benzodiazepine",
+
+    dogDose: "0.2-0.5 mg/kg IV or IM in selected premedication protocols",
+    catDose: "0.2-0.5 mg/kg IV or IM in selected premedication protocols",
+
+    route: "IV, IM; intranasal route for selected emergency protocols",
+
+    frequency: "Single dose or protocol-specific repeat; monitor respiratory and cardiovascular status",
+
+    uses: "Sedation, muscle relaxation, seizure control and anesthetic induction adjunct",
+
+    sideEffects: "Sedation, ataxia, lethargy, paradoxical excitation and respiratory or cardiovascular depression",
+
+    contraindications: "Use caution in respiratory compromise and glaucoma; dose and route depend on indication",
+
+    brands: [
+        "Dormicum",
+        "Versed"
+    ],
+
+    source: "Merck Veterinary Manual — Anticonvulsants for Emergency Treatment of Seizures in Dogs and Cats; WSAVA Guidelines",
+
+    verificationStatus: "Protocol-dependent dose; verify indication and route"
 },
 
 "Acepromazine": {
     class: "Phenothiazine Tranquilizer",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM/PO",
-    frequency: "Coming Soon"
+
+    dogDose: "0.01-0.05 mg/kg IM, IV or SC — protocol dependent",
+    catDose: "0.01-0.05 mg/kg IM, IV or SC — protocol dependent",
+
+    route: "IM, IV or SC",
+
+    frequency: "Usually a single premedication dose; effect may persist for several hours",
+
+    uses: "Tranquilization, preanesthetic medication and reduction of stress",
+
+    sideEffects: "Hypotension, sedation, ataxia, hypothermia and paradoxical excitation",
+
+    contraindications: "Use caution in hypotension, hypovolemia, shock and brachycephalic patients with airway compromise; it does not provide analgesia",
+
+    brands: [
+        "PromAce"
+    ],
+
+    source: "WSAVA Global Small Animal Dental Guidelines; Merck Veterinary Manual",
+
+    verificationStatus: "Reference-based range; assess cardiovascular status and individual patient risk"
 },
 
 "Dexmedetomidine": {
-    class: "Alpha-2 Agonist",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
+  class: "Alpha-2 Adrenergic Agonist",
+  dogDose: "Sedation: 500 mcg/m² IM or 375 mcg/m² IV. Preanaesthesia: 125–375 mcg/m² IM.",
+  catDose: "40 mcg/kg IM for sedation, analgesia and preanaesthesia.",
+  route: "Dog: IM/IV; Cat: IM",
+  frequency: "Single dose; repeat dosing not established in product label.",
+  uses: "Sedation, analgesia and preanaesthetic medication.",
+  sideEffects: "Bradycardia, vasoconstriction, blood pressure changes, respiratory depression, hypothermia and vomiting.",
+  contraindications: "Cardiovascular disease, respiratory disorders, hepatic or renal disease, shock, hypoxia, pre-existing bradycardia or severe debilitation.",
+  brands: ["Dexdomitor"],
+  source: "Zoetis DEXDOMITOR official prescribing information.",
+  verificationStatus: "Verified - product-label based; dose depends on species and indication."
 },
 
 "Medetomidine": {
-    class: "Alpha-2 Agonist",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
+  class: "Alpha-2 Adrenergic Agonist",
+  dogDose: "Sedation: 750 mcg/m² IV or 1000 mcg/m² IM (medetomidine HCl). Premedication: 10–40 mcg/kg.",
+  catDose: "Moderate-deep sedation: 50–150 mcg/kg IM. Anaesthesia with ketamine: 80 mcg/kg IM.",
+  route: "Dog: IM/IV; Cat: IM",
+  frequency: "Single dose; combination protocols depend on procedure and anaesthetic plan.",
+  uses: "Sedation, restraint and preanaesthetic medication; in cats, may be combined with ketamine for short procedures.",
+  sideEffects: "Vomiting, bradycardia, heart block, vasoconstriction, hypertension, reduced cardiac output, respiratory depression and hypothermia.",
+  contraindications: "Severe cardiovascular or respiratory disease, hepatic or renal impairment, pregnancy, diabetes mellitus, shock and severe debilitation.",
+  brands: ["Medetor"],
+  source: "Medetor 1 mg/mL Summary of Product Characteristics, June 2025.",
+  verificationStatus: "Verified - product-label based; formulation and indication dependent."
 },
 
 "Ketamine": {
-    class: "Dissociative Anesthetic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV/IM",
-    frequency: "Coming Soon"
+  class: "Dissociative Anesthetic (NMDA Receptor Antagonist)",
+  dogDose: "5–10 mg/kg IM when combined with medetomidine 10–30 mcg/kg IM for short-term anaesthesia. IV dose must be reduced according to the product label and protocol.",
+  catDose: "2.5–7.5 mg/kg IM when combined with medetomidine 10–80 mcg/kg IM. Dose depends on the medetomidine dose.",
+  route: "IM/IV",
+  frequency: "Single induction dose; additional dosing only under an anaesthetic protocol.",
+  uses: "Induction and maintenance of dissociative anaesthesia, chemical restraint and analgesic adjunct.",
+  sideEffects: "Muscle rigidity, increased muscle tone, salivation, tachycardia, hypertension, dysphoria and prolonged recovery.",
+  contraindications: "Use cautiously in cardiovascular disease, hypertension, severe hepatic or renal impairment and conditions where increased intraocular or intracranial pressure is undesirable.",
+  brands: ["Ketamine veterinary injection"],
+  source: "Veterinary ketamine product SPC; VMD product information, 2026.",
+  verificationStatus: "Verified - combination protocol based; not a universal standalone dose."
 },
 
 "Propofol": {
-    class: "General Anesthetic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "IV",
-    frequency: "Coming Soon"
+  class: "Intravenous General Anaesthetic (GABA-A Modulator)",
+  dogDose: "Induction: 6.5 mg/kg IV unpremedicated; 4 mg/kg with non-alpha-2 premedication; 1 mg/kg with alpha-2 premedication. Titrate to effect.",
+  catDose: "Induction: 8 mg/kg IV unpremedicated; 6 mg/kg with non-alpha-2 premedication; 1.2 mg/kg with alpha-2 premedication. Titrate to effect.",
+  route: "IV only",
+  frequency: "Single induction dose; incremental doses may be administered to effect under anaesthetic monitoring.",
+  uses: "Induction of general anaesthesia and short-term IV anaesthetic maintenance.",
+  sideEffects: "Apnoea, respiratory depression, hypotension, cardiac depression, excitation during recovery and prolonged recovery with repeated exposure.",
+  contraindications: "Hypersensitivity to propofol or formulation excipients; use cautiously in cardiac, respiratory, hepatic or renal impairment and hypovolaemia.",
+  brands: ["Propoflo", "Propoflo Plus"],
+  source: "Propoflo Plus 10 mg/mL Summary of Product Characteristics, January 2025.",
+  verificationStatus: "Verified - label-based induction doses; premedication and formulation dependent."
 }
 ,
+
+
 "Pregabalin": {
 
 class:"Neuropathic Analgesic",
@@ -2943,10 +3170,25 @@ verificationStatus:"Not Recommended For Small Animal Use"
 },
 "Levamisole": {
     class: "Imidazothiazole Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/SC",
-    frequency: "Coming Soon"
+
+    dogDose: "Not established here — verify species-specific reference",
+    catDose: "Not established here — verify species-specific reference",
+
+    route: "Formulation and species dependent",
+
+    frequency: "Follow verified species-specific protocol",
+
+    uses: "Antinematodal activity; susceptible parasites depend on animal species and formulation",
+
+    sideEffects: "Excess exposure may cause cholinergic signs, including salivation, vomiting, tremors and weakness",
+
+    contraindications: "Avoid unverified dosing; check species, formulation, concurrent medications and withdrawal periods where applicable",
+
+    brands: [],
+
+    source: "Merck Veterinary Manual — Pharmacokinetics of Anthelmintics in Animals",
+
+    verificationStatus: "Companion-animal dose pending verification"
 },
 
 "Febantel": {
@@ -2988,12 +3230,26 @@ verificationStatus:"Verified"
 
 "Closantel": {
     class: "Salicylanilide Anthelmintic",
-    dogDose: "Coming Soon",
-    catDose: "Coming Soon",
-    route: "PO/SC",
-    frequency: "Coming Soon"
-},
 
+    dogDose: "Not established here — do not extrapolate livestock dose",
+    catDose: "Not established here — do not extrapolate livestock dose",
+
+    route: "Product and species dependent",
+
+    frequency: "Follow species-specific product label",
+
+    uses: "Selected liver flukes and blood-feeding nematodes in susceptible livestock species",
+
+    sideEffects: "Overdose can cause serious toxicity, including visual impairment or blindness",
+
+    contraindications: "Species-specific use only; verify formulation, dose and withdrawal periods",
+
+    brands: [],
+
+    source: "Merck Veterinary Manual — Pharmacokinetics of Anthelmintics in Animals",
+
+    verificationStatus: "Livestock-oriented entry; companion-animal dosing not verified"
+},
 "Rafoxanide": {
     class: "Salicylanilide Anthelmintic",
     dogDose: "Coming Soon",

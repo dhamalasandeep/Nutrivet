@@ -2610,3 +2610,66 @@ function searchDrug() {
     .innerHTML = result;
 
 }
+// =====================================
+// GLOBAL DRUG LIBRARY BACK NAVIGATION
+// =====================================
+
+let drugNavigationStack = [];
+
+function saveDrugPage() {
+    const result = document.getElementById("drugResult");
+    if (!result) return;
+
+    drugNavigationStack.push(result.innerHTML);
+}
+
+function goBackDrugPage() {
+    const result = document.getElementById("drugResult");
+
+    if (drugNavigationStack.length > 0) {
+        result.innerHTML = drugNavigationStack.pop();
+    } else {
+        goHomeAll();
+    }
+}
+
+// Automatically save the previous drug screen
+document.addEventListener("click", function (event) {
+    const button = event.target.closest("#drugResult button");
+
+    if (!button) return;
+
+    // Do not save a Back button as a new page
+    if (button.dataset.backButton === "true") {
+        return;
+    }
+
+    saveDrugPage();
+}, true);
+// =====================================
+// GO TO HOME FROM ANY SCREEN
+// =====================================
+
+function goHomeAll() {
+    // Hide special pages
+    const vaccinePage = document.getElementById("vaccinePage");
+    const drugPage = document.getElementById("drugPage");
+    const nutritionSection = document.getElementById("nutritionSection");
+
+    if (vaccinePage) vaccinePage.style.display = "none";
+    if (drugPage) drugPage.style.display = "none";
+    if (nutritionSection) nutritionSection.style.display = "none";
+
+    // Restore the main dashboard containers
+    document.querySelectorAll(".container").forEach(function (container) {
+        container.style.display = "block";
+    });
+
+    // Reset drug navigation
+    drugNavigationStack = [];
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}

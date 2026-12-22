@@ -575,3 +575,22 @@ padding:10px 0;
 font-size:16px;
 
 }
+#globalHomeButton {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    z-index: 9999;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #176b45;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+#globalHomeButton:hover {
+    background: #105536;
+}

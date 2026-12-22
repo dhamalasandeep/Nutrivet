@@ -15,6 +15,11 @@
 <tittle>NutriVet</tittle>
 <link rel="stylesheet" href="style.css">
 </head>
+<button id="globalHomeButton"
+        onclick="goHomeAll()"
+        title="Go to Home">
+    🏠 Home
+</button>
 
 <body>
     <body>
@@ -22,7 +27,7 @@
 <div id="vaccinePage" style="display:none;">
 
 ```
-<button onclick="goHome()">⬅ Back</button>
+
 
 <div class="card">
 
@@ -48,10 +53,6 @@
 
 <div id="drugPage" style="display:none;">
 
-```
-<button onclick="goHomeDrug()">
-    ⬅ Back
-</button>
 
 <div class="card">
 
@@ -86,6 +87,12 @@ Search
 <button onclick="showSedatives()">
     😴 Sedatives
 </button>
+<div id="drugNavigationControls">
+    <button onclick="goBackDrugPage()">
+        ⬅ Back
+    </button>
+</div>
+
     <div id="drugResult"></div>
 
 </div>
