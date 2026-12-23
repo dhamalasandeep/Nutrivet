@@ -776,7 +776,7 @@ if (health === "Liver Disease") {
     "Provide highly digestible diet. Monitor liver parameters and avoid excessive fat intake.";
 }
 
-if (health === "Weight Loss Required") {
+if (health === "Weight Loss required") {
 healthNote =
 "Goal: Controlled weight reduction. Calorie restriction and regular exercise recommended.";
 }
@@ -1765,6 +1765,7 @@ function showAmoxicillin() {
     `;
 
 }
+
 function showDrug(drugName) {
 
     const drug = drugs[drugName];
@@ -1802,6 +1803,16 @@ function showDrug(drugName) {
     </div>
 
     `;
+
+    // Smooth auto scroll to drug details
+    setTimeout(() => {
+
+        document.getElementById("drugResult").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }, 100);
 
 }
 
@@ -2538,6 +2549,407 @@ function showSedatives() {
     `;
 
 }
+
+function showAntiemetics() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>🤢 Antiemetics</h3>
+
+    <button onclick="showDrug('Maropitant')">
+        Maropitant
+    </button>
+
+    <button onclick="showDrug('Ondansetron')">
+        Ondansetron
+    </button>
+
+    <button onclick="showDrug('Metoclopramide')">
+        Metoclopramide
+    </button>
+
+    <button onclick="showDrug('Dolasetron')">
+        Dolasetron
+    </button>
+
+    `;
+
+}
+
+function showGastrointestinal() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>🩺 Gastrointestinal Drugs</h3>
+
+    <button onclick="showDrug('Omeprazole')">
+        Omeprazole
+    </button>
+
+    <button onclick="showDrug('Pantoprazole')">
+        Pantoprazole
+    </button>
+
+    <button onclick="showDrug('Famotidine')">
+        Famotidine
+    </button>
+
+    <button onclick="showDrug('Sucralfate')">
+        Sucralfate
+    </button>
+
+    <button onclick="showDrug('Metoclopramide')">
+        Metoclopramide
+    </button>
+
+    <button onclick="showDrug('Cisapride')">
+        Cisapride
+    </button>
+
+    <button onclick="showDrug('Lactulose')">
+        Lactulose
+    </button>
+
+    `;
+
+}
+function showOpioids() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>💊 Opioids</h3>
+    PART OF ANALGESICS 
+`;
+}
+
+
+function showCardiovascular() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>❤️ Cardiovascular Drugs</h3>
+
+    <button onclick="showDrug('Furosemide')">
+        Furosemide
+    </button>
+
+    <button onclick="showDrug('Pimobendan')">
+        Pimobendan
+    </button>
+
+    <button onclick="showDrug('Digoxin')">
+        Digoxin
+    </button>
+
+    <button onclick="showDrug('Enalapril')">
+        Enalapril
+    </button>
+
+    <button onclick="showDrug('Benazepril')">
+        Benazepril
+    </button>
+
+    <button onclick="showDrug('Amlodipine')">
+        Amlodipine
+    </button>
+
+    <button onclick="showDrug('Atenolol')">
+        Atenolol
+    </button>
+
+    <button onclick="showDrug('Sildenafil')">
+        Sildenafil
+    </button>
+
+    `;
+
+}
+
+function showEmergencyAndAntidotes() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>🚨 Emergency & Antidotes</h3>
+
+    <button onclick="showDrug('Atropine')">
+        Atropine
+    </button>
+
+    <button onclick="showDrug('Adrenaline')">
+        Adrenaline
+    </button>
+
+    <button onclick="showDrug('Naloxone')">
+        Naloxone
+    </button>
+
+    <button onclick="showDrug('Flumazenil')">
+        Flumazenil
+    </button>
+
+    <button onclick="showDrug('Vitamin K1')">
+        Vitamin K1
+    </button>
+
+    <button onclick="showDrug('N-Acetylcysteine')">
+        N-Acetylcysteine
+    </button>
+
+    <button onclick="showDrug('Pralidoxime')">
+        Pralidoxime
+    </button>
+
+    <button onclick="showDrug('Activated Charcoal')">
+        Activated Charcoal
+    </button>
+
+    `;
+
+}
+
+function showAntineoplastics() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>🧬 Antineoplastic Drugs</h3>
+
+    <button onclick="showDrug('Cyclophosphamide')">
+        Cyclophosphamide
+    </button>
+
+    <button onclick="showDrug('Vincristine')">
+        Vincristine
+    </button>
+
+    <button onclick="showDrug('Vinblastine')">
+        Vinblastine
+    </button>
+
+    <button onclick="showDrug('Doxorubicin')">
+        Doxorubicin
+    </button>
+
+    <button onclick="showDrug('Carboplatin')">
+        Carboplatin
+    </button>
+
+    <button onclick="showDrug('L-asparaginase')">
+        L-Asparaginase
+    </button>
+
+    <button onclick="showDrug('Lomustine')">
+        Lomustine
+    </button>
+
+    `;
+
+}
+
+function showDermatological() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>🧴 Dermatological Drugs</h3>
+
+    <button onclick="showDrug('Chlorhexidine')">
+        Chlorhexidine
+    </button>
+
+    <button onclick="showDrug('Mupirocin')">
+        Mupirocin
+    </button>
+
+    <button onclick="showDrug('Fusidic Acid')">
+        Fusidic Acid
+    </button>
+
+    <button onclick="showDrug('Ketoconazole')">
+        Ketoconazole
+    </button>
+
+    <button onclick="showDrug('Miconazole')">
+        Miconazole
+    </button>
+
+    <button onclick="showDrug('Terbinafine')">
+        Terbinafine
+    </button>
+
+    <button onclick="showDrug('Apoquel')">
+        Apoquel
+    </button>
+
+    <button onclick="showDrug('Oclacitinib')">
+        Oclacitinib
+    </button>
+
+    `;
+
+}
+
+function showOphthalmic() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>👁️ Ophthalmic Drugs</h3>
+
+    <button onclick="showDrug('Atropine Eye Drops')">
+        Atropine
+    </button>
+
+    <button onclick="showDrug('Tropicamide')">
+        Tropicamide
+    </button>
+
+    <button onclick="showDrug('Ciprofloxacin Eye Drops')">
+        Ciprofloxacin
+    </button>
+
+    <button onclick="showDrug('Ofloxacin Eye Drops')">
+        Ofloxacin
+    </button>
+
+    <button onclick="showDrug('Artificial Tears')">
+        Artificial Tears
+    </button>
+
+    <button onclick="showDrug('Timolol Eye Drops')">
+        Timolol
+    </button>
+
+    <button onclick="showDrug('Dorzolamide')">
+        Dorzolamide
+    </button>
+
+    <button onclick="showDrug('Prednisolone Eye Drops')">
+        Prednisolone
+    </button>
+
+    `;
+
+}
+
+function showOtic() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>👂 Otic Drugs</h3>
+
+    <button onclick="showDrug('Mometasone Otic')">
+        Mometasone
+    </button>
+
+    <button onclick="showDrug('Gentamicin Otic')">
+        Gentamicin
+    </button>
+
+    <button onclick="showDrug('Clotrimazole Otic')">
+        Clotrimazole
+    </button>
+
+    <button onclick="showDrug('Enrofloxacin Otic')">
+        Enrofloxacin
+    </button>
+
+    <button onclick="showDrug('Tris-EDTA')">
+        Tris-EDTA
+    </button>
+
+    <button onclick="showDrug('Hydrocortisone Otic')">
+        Hydrocortisone
+    </button>
+
+    `;
+
+}
+
+function showEndocrine() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>⚕️ Endocrine Drugs</h3>
+
+    <button onclick="showDrug('Insulin')">
+        Insulin
+    </button>
+
+    <button onclick="showDrug('Levothyroxine')">
+        Levothyroxine
+    </button>
+
+    <button onclick="showDrug('Methimazole')">
+        Methimazole
+    </button>
+
+    <button onclick="showDrug('Trilostane')">
+        Trilostane
+    </button>
+
+    <button onclick="showDrug('Mitotane')">
+        Mitotane
+    </button>
+
+    <button onclick="showDrug('Desoxycorticosterone Pivalate')">
+        DOCP
+    </button>
+
+    <button onclick="showDrug('Prednisolone')">
+        Prednisolone
+    </button>
+
+    `;
+
+}
+
+function showReproductiveHormonal() {
+
+    document.getElementById("drugResult").innerHTML = `
+
+    <h3>🐾 Reproductive & Hormonal Drugs</h3>
+
+    <button onclick="showDrug('Oxytocin')">
+        Oxytocin
+    </button>
+
+    <button onclick="showDrug('Prostaglandin F2 Alpha')">
+        Prostaglandin F2α
+    </button>
+
+    <button onclick="showDrug('Cloprostenol')">
+        Cloprostenol
+    </button>
+
+    <button onclick="showDrug('Dinoprost')">
+        Dinoprost
+    </button>
+
+    <button onclick="showDrug('Gonadotropin Releasing Hormone')">
+        GnRH
+    </button>
+
+    <button onclick="showDrug('hCG')">
+        hCG
+    </button>
+
+    <button onclick="showDrug('Progesterone')">
+        Progesterone
+    </button>
+
+    <button onclick="showDrug('Altrenogest')">
+        Altrenogest
+    </button>
+
+    <button onclick="showDrug('Cabergoline')">
+        Cabergoline
+    </button>
+
+    `;
+
+}
+
+
+
+
 function searchDrug() {
 
     let search = document
