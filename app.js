@@ -2576,43 +2576,52 @@ function showAntiemetics() {
 
 }
 
+
 function showGastrointestinal() {
 
     document.getElementById("drugResult").innerHTML = `
 
     <h3>🩺 Gastrointestinal Drugs</h3>
 
-    <button onclick="showDrug('Omeprazole')">
-        Omeprazole
-    </button>
+    <h4>Acid Reducers & Antiulcer Drugs</h4>
 
-    <button onclick="showDrug('Pantoprazole')">
-        Pantoprazole
-    </button>
+    <button onclick="showDrug('Omeprazole')">Omeprazole</button>
+    <button onclick="showDrug('Pantoprazole')">Pantoprazole</button>
+    <button onclick="showDrug('Famotidine')">Famotidine</button>
+    <button onclick="showDrug('Cimetidine')">Cimetidine</button>
+    <button onclick="showDrug('Ranitidine')">Ranitidine</button>
+    <button onclick="showDrug('Nizatidine')">Nizatidine</button>
+    <button onclick="showDrug('Sucralfate')">Sucralfate</button>
+    <button onclick="showDrug('Misoprostol')">Misoprostol</button>
 
-    <button onclick="showDrug('Famotidine')">
-        Famotidine
-    </button>
+    <h4>Prokinetic & Antiemetic Drugs</h4>
 
-    <button onclick="showDrug('Sucralfate')">
-        Sucralfate
-    </button>
+    <button onclick="showDrug('Metoclopramide')">Metoclopramide</button>
+    <button onclick="showDrug('Cisapride')">Cisapride</button>
+    <button onclick="showDrug('Domperidone')">Domperidone</button>
+    <button onclick="showDrug('Erythromycin')">Erythromycin</button>
+    <button onclick="showDrug('Maropitant')">Maropitant</button>
+    <button onclick="showDrug('Ondansetron')">Ondansetron</button>
+    <button onclick="showDrug('Dolasetron')">Dolasetron</button>
 
-    <button onclick="showDrug('Metoclopramide')">
-        Metoclopramide
-    </button>
+    <h4>Laxatives & Stool Softeners</h4>
 
-    <button onclick="showDrug('Cisapride')">
-        Cisapride
-    </button>
+    <button onclick="showDrug('Lactulose')">Lactulose</button>
+    <button onclick="showDrug('Bisacodyl')">Bisacodyl</button>
+    <button onclick="showDrug('Polyethylene Glycol 3350')">Polyethylene Glycol 3350</button>
+    <button onclick="showDrug('Docusate Sodium')">Docusate Sodium</button>
+    <button onclick="showDrug('Magnesium Hydroxide')">Magnesium Hydroxide</button>
 
-    <button onclick="showDrug('Lactulose')">
-        Lactulose
-    </button>
+    <h4>Antidiarrheal Drugs</h4>
+
+    <button onclick="showDrug('Loperamide')">Loperamide</button>
+    <button onclick="showDrug('Diphenoxylate')">Diphenoxylate</button>
+    <button onclick="showDrug('Bismuth Subsalicylate')">Bismuth Subsalicylate</button>
+    <button onclick="showDrug('Kaolin-Pectin')">Kaolin-Pectin</button>
 
     `;
-
 }
+
 function showOpioids() {
 
     document.getElementById("drugResult").innerHTML = `
@@ -2623,47 +2632,71 @@ function showOpioids() {
 }
 
 
+
 function showCardiovascular() {
 
     document.getElementById("drugResult").innerHTML = `
 
     <h3>❤️ Cardiovascular Drugs</h3>
 
-    <button onclick="showDrug('Furosemide')">
-        Furosemide
-    </button>
+    <h4>ACE Inhibitors</h4>
 
-    <button onclick="showDrug('Pimobendan')">
-        Pimobendan
-    </button>
+    <button onclick="showDrug('Enalapril')">Enalapril</button>
+    <button onclick="showDrug('Benazepril')">Benazepril</button>
+    <button onclick="showDrug('Captopril')">Captopril</button>
 
-    <button onclick="showDrug('Digoxin')">
-        Digoxin
-    </button>
+    <h4>Diuretics</h4>
 
-    <button onclick="showDrug('Enalapril')">
-        Enalapril
-    </button>
+    <button onclick="showDrug('Furosemide')">Furosemide</button>
+    <button onclick="showDrug('Torsemide')">Torsemide</button>
+    <button onclick="showDrug('Spironolactone')">Spironolactone</button>
+    <button onclick="showDrug('Hydrochlorothiazide')">Hydrochlorothiazide</button>
 
-    <button onclick="showDrug('Benazepril')">
-        Benazepril
-    </button>
+    <h4>Cardiac Inotropes</h4>
 
-    <button onclick="showDrug('Amlodipine')">
-        Amlodipine
-    </button>
+    <button onclick="showDrug('Pimobendan')">Pimobendan</button>
+    <button onclick="showDrug('Digoxin')">Digoxin</button>
+    <button onclick="showDrug('Dobutamine')">Dobutamine</button>
+    <button onclick="showDrug('Dopamine')">Dopamine</button>
 
-    <button onclick="showDrug('Atenolol')">
-        Atenolol
-    </button>
+    <h4>Beta Blockers</h4>
 
-    <button onclick="showDrug('Sildenafil')">
-        Sildenafil
-    </button>
+    <button onclick="showDrug('Atenolol')">Atenolol</button>
+    <button onclick="showDrug('Propranolol')">Propranolol</button>
+    <button onclick="showDrug('Metoprolol')">Metoprolol</button>
+    <button onclick="showDrug('Carvedilol')">Carvedilol</button>
+    <button onclick="showDrug('Sotalol')">Sotalol</button>
+
+    <h4>Antiarrhythmic Drugs</h4>
+
+    <button onclick="showDrug('Amiodarone')">Amiodarone</button>
+    <button onclick="showDrug('Lidocaine')">Lidocaine</button>
+    <button onclick="showDrug('Procainamide')">Procainamide</button>
+    <button onclick="showDrug('Mexiletine')">Mexiletine</button>
+    <button onclick="showDrug('Diltiazem')">Diltiazem</button>
+
+    <h4>Calcium Channel Blockers</h4>
+
+    <button onclick="showDrug('Amlodipine')">Amlodipine</button>
+
+    <h4>Vasodilators & Vasopressors</h4>
+
+    <button onclick="showDrug('Hydralazine')">Hydralazine</button>
+    <button onclick="showDrug('Nitroglycerin')">Nitroglycerin</button>
+    <button onclick="showDrug('Sodium Nitroprusside')">Sodium Nitroprusside</button>
+    <button onclick="showDrug('Norepinephrine')">Norepinephrine</button>
+    <button onclick="showDrug('Sildenafil')">Sildenafil</button>
+
+    <h4>Anticoagulants & Antiplatelet Drugs</h4>
+
+    <button onclick="showDrug('Clopidogrel')">Clopidogrel</button>
+    <button onclick="showDrug('Enoxaparin')">Enoxaparin</button>
+    <button onclick="showDrug('Rivaroxaban')">Rivaroxaban</button>
 
     `;
 
 }
+
 
 function showEmergencyAndAntidotes() {
 
@@ -3085,3 +3118,34 @@ function goHomeAll() {
         behavior: "smooth"
     });
 }
+
+// Auto scroll for all Drug Library categories on mobile and desktop
+
+document.addEventListener("click", function(event) {
+
+    const button = event.target.closest("button");
+
+    if (!button) return;
+
+    const action = button.getAttribute("onclick") || "";
+
+    if (action.startsWith("show")) {
+
+        setTimeout(() => {
+
+            const result = document.getElementById("drugResult");
+
+            if (result && result.innerHTML.trim() !== "") {
+
+                result.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+            }
+
+        }, 150);
+
+    }
+
+});
