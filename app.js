@@ -2698,43 +2698,76 @@ function showCardiovascular() {
 }
 
 
+
 function showEmergencyAndAntidotes() {
 
     document.getElementById("drugResult").innerHTML = `
 
     <h3>🚨 Emergency & Antidotes</h3>
 
-    <button onclick="showDrug('Atropine')">
-        Atropine
-    </button>
+    <h4>Cardiopulmonary Resuscitation (CPR)</h4>
 
-    <button onclick="showDrug('Adrenaline')">
-        Adrenaline
-    </button>
+    <button onclick="showDrug('Epinephrine')">Epinephrine</button>
+    <button onclick="showDrug('Atropine')">Atropine</button>
+    <button onclick="showDrug('Vasopressin')">Vasopressin</button>
+    <button onclick="showDrug('Norepinephrine')">Norepinephrine</button>
+    <button onclick="showDrug('Dopamine')">Dopamine</button>
+    <button onclick="showDrug('Dobutamine')">Dobutamine</button>
 
-    <button onclick="showDrug('Naloxone')">
-        Naloxone
-    </button>
+    <h4>Emergency & Critical Care Drugs</h4>
 
-    <button onclick="showDrug('Flumazenil')">
-        Flumazenil
-    </button>
+    <button onclick="showDrug('Diazepam')">Diazepam</button>
+    <button onclick="showDrug('Midazolam')">Midazolam</button>
+    <button onclick="showDrug('Dextrose 50%')">Dextrose 50%</button>
+    <button onclick="showDrug('Calcium Gluconate')">Calcium Gluconate</button>
+    <button onclick="showDrug('Sodium Bicarbonate')">Sodium Bicarbonate</button>
+    <button onclick="showDrug('Mannitol')">Mannitol</button>
+    <button onclick="showDrug('Hypertonic Saline')">Hypertonic Saline</button>
+    <button onclick="showDrug('Glycopyrrolate')">Glycopyrrolate</button>
+    <button onclick="showDrug('Terbutaline')">Terbutaline</button>
 
-    <button onclick="showDrug('Vitamin K1')">
-        Vitamin K1
-    </button>
+    <h4>Anticonvulsants & Neurological Emergencies</h4>
 
-    <button onclick="showDrug('N-Acetylcysteine')">
-        N-Acetylcysteine
-    </button>
+    <button onclick="showDrug('Levetiracetam')">Levetiracetam</button>
+    <button onclick="showDrug('Phenobarbital')">Phenobarbital</button>
+    <button onclick="showDrug('Propofol')">Propofol</button>
+    <button onclick="showDrug('Methocarbamol')">Methocarbamol</button>
+    <button onclick="showDrug('Cyproheptadine')">Cyproheptadine</button>
 
-    <button onclick="showDrug('Pralidoxime')">
-        Pralidoxime
-    </button>
+    <h4>Poisoning & Specific Antidotes</h4>
 
-    <button onclick="showDrug('Activated Charcoal')">
-        Activated Charcoal
-    </button>
+    <button onclick="showDrug('Naloxone')">Naloxone</button>
+    <button onclick="showDrug('Flumazenil')">Flumazenil</button>
+    <button onclick="showDrug('Pralidoxime')">Pralidoxime</button>
+    <button onclick="showDrug('Neostigmine')">Neostigmine</button>
+    <button onclick="showDrug('N-Acetylcysteine')">N-Acetylcysteine</button>
+    <button onclick="showDrug('Vitamin K1')">Vitamin K1</button>
+    <button onclick="showDrug('Methylene Blue')">Methylene Blue</button>
+    <button onclick="showDrug('Fomepizole')">Fomepizole</button>
+    <button onclick="showDrug('Ethanol')">Ethanol</button>
+    <button onclick="showDrug('Hydroxocobalamin')">Hydroxocobalamin</button>
+    <button onclick="showDrug('Sodium Thiosulfate')">Sodium Thiosulfate</button>
+    <button onclick="showDrug('Sodium Nitrite')">Sodium Nitrite</button>
+    <button onclick="showDrug('Pyridoxine')">Pyridoxine</button>
+
+    <h4>Heavy Metal Chelators</h4>
+
+    <button onclick="showDrug('Deferoxamine')">Deferoxamine</button>
+    <button onclick="showDrug('Calcium Disodium EDTA')">Calcium Disodium EDTA</button>
+    <button onclick="showDrug('Succimer')">Succimer</button>
+    <button onclick="showDrug('Dimercaprol')">Dimercaprol</button>
+    <button onclick="showDrug('D-Penicillamine')">D-Penicillamine</button>
+
+    <h4>Anticoagulant Reversal & Toxicity Management</h4>
+
+    <button onclick="showDrug('Protamine Sulfate')">Protamine Sulfate</button>
+    <button onclick="showDrug('Activated Charcoal')">Activated Charcoal</button>
+    <button onclick="showDrug('Lipid Emulsion 20%')">Lipid Emulsion 20%</button>
+
+    <h4>Other Emergency Drugs</h4>
+
+    <button onclick="showDrug('Dantrolene')">Dantrolene</button>
+    <button onclick="showDrug('Thiamine')">Thiamine</button>
 
     `;
 
@@ -2983,37 +3016,58 @@ function showReproductiveHormonal() {
 
 
 
+
 function searchDrug() {
 
     let search = document
-    .getElementById("drugSearch")
-    .value
-    .toLowerCase()
-    .trim();
+        .getElementById("drugSearch")
+        .value
+        .toLowerCase()
+        .trim();
 
     let result = "";
+
+    if (!search) {
+        document.getElementById("drugResult").innerHTML = "";
+        return;
+    }
 
     for (let drug in drugs) {
 
         const drugData = drugs[drug];
 
         const drugName =
-        drug.toLowerCase();
+            drug.toLowerCase();
 
         const drugClass =
-        (drugData.class || "")
-        .toLowerCase();
+            (drugData.class || "").toLowerCase();
 
         const brands =
-        (drugData.brands || [])
-        .join(" ")
-        .toLowerCase();
+            (drugData.brands || [])
+            .join(" ")
+            .toLowerCase();
 
-        if (
-            drugName.includes(search) ||
-            drugClass.includes(search) ||
-            brands.includes(search)
-        ) {
+        const uses =
+            (drugData.uses || "").toLowerCase();
+
+        const sideEffects =
+            (drugData.sideEffects || "").toLowerCase();
+
+       const keywords =
+    Array.isArray(drugData.keywords)
+    ? drugData.keywords.join(" ").toLowerCase()
+    : (drugData.keywords || "").toString().toLowerCase();
+
+        const searchableText = [
+            drugName,
+            drugClass,
+            brands,
+            uses,
+            sideEffects,
+            keywords
+        ].join(" ");
+
+        if (searchableText.includes(search)) {
 
             result += `
 
@@ -3022,7 +3076,10 @@ function searchDrug() {
                 <h4>${drug}</h4>
 
                 <p><b>Class:</b>
-                ${drugData.class}</p>
+                ${drugData.class || "Not specified"}</p>
+
+                <p><b>Uses:</b>
+                ${drugData.uses || "Not specified"}</p>
 
                 <button
                 onclick="showDrug('${drug}')">
@@ -3039,22 +3096,22 @@ function searchDrug() {
 
     }
 
-    if(result === ""){
+    if (result === "") {
 
         result = `
         <div class="result-card">
-
-        ❌ No drug found
-
+            ❌ No drug found
         </div>
         `;
+
     }
 
     document
-    .getElementById("drugResult")
-    .innerHTML = result;
+        .getElementById("drugResult")
+        .innerHTML = result;
 
 }
+
 // =====================================
 // GLOBAL DRUG LIBRARY BACK NAVIGATION
 // =====================================

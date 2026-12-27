@@ -3630,7 +3630,7 @@ verificationStatus:"Verified"
 
     frequency: "q8-24h depending on route and species",
 
-    uses: "Nausea, vomiting, chemotherapy-induced emesis",
+    uses: "Nausea, vomiting,antiemesis, chemotherapy-induced emesis",
 
     sideEffects: "Constipation, diarrhea, lethargy",
 
@@ -4050,75 +4050,7 @@ verificationStatus:"Verified"
     verificationStatus: "Verified"
 },
 
-"Benazepril": {
-    class: "Angiotensin-Converting Enzyme (ACE) Inhibitor",
-    dogDose: "0.25-0.5 mg/kg",
-    catDose: "0.25-0.5 mg/kg",
-    route: "PO",
-    frequency: "Dogs: q12-24h; Cats: q12-24h",
-    uses: "Congestive heart failure, systemic hypertension and protein-losing renal disease",
-    sideEffects: "Hypotension, vomiting, diarrhea, azotemia, hyperkalemia",
-    contraindications: "Hypersensitivity; use cautiously in dehydration, hypotension and renal dysfunction. Avoid during pregnancy",
-    brands: ["Fortekor", "Benazepril"],
-    source: "Merck Veterinary Manual — ACE Inhibitors for Use in Animals",
-    verificationStatus: "Verified"
-},
 
-"Pimobendan": {
-    class: "Calcium Sensitizer; Phosphodiesterase III Inhibitor; Positive Inotrope",
-    dogDose: "0.25-0.3 mg/kg",
-    catDose: "0.25 mg/kg (off-label)",
-    route: "PO",
-    frequency: "Dogs: q8-12h; Cats: q12h (off-label)",
-    uses: "Congestive heart failure associated with dilated cardiomyopathy and myxomatous mitral valve disease",
-    sideEffects: "Vomiting, diarrhea, reduced appetite, tachycardia and arrhythmias",
-    contraindications: "Hypertrophic cardiomyopathy, aortic stenosis and other conditions where increased cardiac output is inappropriate",
-    brands: ["Vetmedin"],
-    source: "Merck Veterinary Manual — Principles of Therapy of Cardiovascular Disease in Animals",
-    verificationStatus: "Verified (feline use is extra-label)"
-},
-
-"Amlodipine": {
-    class: "Dihydropyridine Calcium Channel Blocker",
-    dogDose: "0.1-0.2 mg/kg q12h or 0.2-0.4 mg/kg q24h",
-    catDose: "0.625-1.25 mg/cat",
-    route: "PO",
-    frequency: "Dogs: q12-24h; Cats: q12-24h",
-    uses: "Systemic hypertension, especially feline hypertension; arterial vasodilation",
-    sideEffects: "Hypotension, lethargy, gingival hyperplasia, tachycardia",
-    contraindications: "Hypersensitivity; use cautiously in hypotension, severe cardiac disease and hepatic dysfunction",
-    brands: ["Amlodipine", "Norvasc"],
-    source: "Merck Veterinary Manual — Vasoactive Drugs for Use in Animals",
-    verificationStatus: "Verified"
-},
-
-"Furosemide": {
-    class: "Loop Diuretic",
-    dogDose: "Acute: 2-4 mg/kg IV/IM; Long-term: 1-6 mg/kg PO",
-    catDose: "Acute: 0.5-2 mg/kg IV/IM; Long-term: 1-2 mg/kg PO",
-    route: "PO/IV/IM",
-    frequency: "Dogs: Acute q1-6h; PO q8-12h. Cats: Acute q1-8h; PO q12-24h",
-    uses: "Congestive heart failure, pulmonary edema, pleural effusion and fluid overload",
-    sideEffects: "Dehydration, hypokalemia, hyponatremia, azotemia, hypotension",
-    contraindications: "Anuria, severe dehydration and electrolyte depletion; use cautiously in renal dysfunction",
-    brands: ["Lasix", "Frusemide"],
-    source: "Merck Veterinary Manual — Principles of Therapy of Cardiovascular Disease in Animals",
-    verificationStatus: "Verified"
-},
-
-"Enalapril": {
-    class: "Angiotensin-Converting Enzyme (ACE) Inhibitor",
-    dogDose: "0.25-0.5 mg/kg",
-    catDose: "0.25-0.5 mg/kg",
-    route: "PO",
-    frequency: "Dogs: q12-24h; Cats: q12-24h",
-    uses: "Congestive heart failure, systemic hypertension and cardiac disease management",
-    sideEffects: "Hypotension, vomiting, diarrhea, azotemia, hyperkalemia",
-    contraindications: "Hypersensitivity; use cautiously in dehydration, hypotension and renal dysfunction. Avoid during pregnancy",
-    brands: ["Enacard", "Enalapril"],
-    source: "Merck Veterinary Manual — ACE Inhibitors for Use in Animals; Commonly Used Cardiovascular Drugs and Dosages",
-    verificationStatus: "Verified"
-},
 
 "Benazepril": {
     class: "Angiotensin-Converting Enzyme (ACE) Inhibitor",
@@ -4456,7 +4388,641 @@ verificationStatus:"Verified"
     brands: ["HydroDIURIL", "Esidrix"],
     source: "Merck Veterinary Manual — Commonly Used Cardiovascular Drugs and Dosages",
     verificationStatus: "Verified"
+},
+
+"Digoxin": {
+    class: "Cardiac Glycoside; Positive Inotropic Agent",
+    dogDose: "0.0025-0.005 mg/kg",
+    catDose: "Cats <3 kg: 0.01 mg/kg q48h; 3-6 kg: 1/4 of 0.125 mg tablet q24-48h; >6 kg: 1/4 of 0.125 mg tablet q12-24h",
+    route: "PO",
+    frequency: "Dogs: q12h; Cats: weight-dependent",
+    uses: "Adjunctive treatment of selected supraventricular arrhythmias, particularly atrial fibrillation, and selected cases of chronic congestive heart failure",
+    sideEffects: "Anorexia, vomiting, diarrhea, bradycardia, AV block and cardiac arrhythmias",
+    contraindications: "Significant bradycardia, AV block and rapid ventricular tachycardia; use cautiously in renal dysfunction and electrolyte abnormalities",
+    brands: ["Lanoxin", "Digoxin"],
+    source: "Merck Veterinary Manual — Cardiac Medications of Dogs and Cats; Positive Inotropes for Use in Animals",
+    verificationStatus: "Verified (narrow therapeutic index; serum monitoring required)"
+},
+
+"Atenolol": {
+    class: "Selective Beta-1 Adrenergic Receptor Blocker",
+    dogDose: "0.2-1 mg/kg",
+    catDose: "1-2.5 mg/kg or 6.25-12.5 mg/cat",
+    route: "PO",
+    frequency: "q12h",
+    uses: "Supraventricular tachyarrhythmias, selected cases of systemic hypertension and feline hypertrophic cardiomyopathy",
+    sideEffects: "Bradycardia, hypotension, lethargy, weakness and exercise intolerance",
+    contraindications: "Severe bradycardia, advanced AV block and decompensated heart failure; use cautiously in respiratory disease",
+    brands: ["Tenormin", "Aten"],
+    source: "Merck Veterinary Manual — Commonly Used Cardiovascular Drugs and Dosages",
+    verificationStatus: "Verified"
+},
+
+"Diltiazem": {
+    class: "Non-Dihydropyridine Calcium Channel Blocker",
+    dogDose: "Immediate release: 0.5-2.5 mg/kg; sustained release: 1-4 mg/kg",
+    catDose: "Immediate release: 7.5 mg/cat; sustained release: 30-60 mg/cat",
+    route: "PO",
+    frequency: "Dogs: q8h immediate release or q12h sustained release; Cats: q8h immediate release or q12-24h sustained release",
+    uses: "Rate control in atrial fibrillation and management of selected supraventricular tachyarrhythmias",
+    sideEffects: "Bradycardia, hypotension, lethargy, vomiting and reduced appetite",
+    contraindications: "Severe hypotension, significant bradycardia and advanced AV block; use cautiously in systolic myocardial dysfunction",
+    brands: ["Cardizem", "Dilzem"],
+    source: "Merck Veterinary Manual — Commonly Used Cardiovascular Drugs and Dosages",
+    verificationStatus: "Verified (formulation-dependent dosing)"
+},
+
+"Spironolactone": {
+    class: "Potassium-Sparing Diuretic; Aldosterone Antagonist",
+    dogDose: "1-2 mg/kg q12h or 2-4 mg/kg q24h",
+    catDose: "1-2 mg/kg",
+    route: "PO",
+    frequency: "Dogs: q12-24h; Cats: q12-24h",
+    uses: "Adjunctive treatment of congestive heart failure; cardioprotective and antifibrotic effects",
+    sideEffects: "Hyperkalemia, vomiting, diarrhea, lethargy; facial excoriation reported in cats",
+    contraindications: "Hyperkalemia, anuria and severe renal dysfunction; use cautiously with ACE inhibitors",
+    brands: ["Aldactone", "Prilactone"],
+    source: "Merck Veterinary Manual — Diuretics for Use in Animals; Cardiac Medications of Dogs and Cats",
+    verificationStatus: "Verified"
+},
+
+"Torsemide": {
+    class: "Loop Diuretic",
+    dogDose: "0.1-0.4 mg/kg",
+    catDose: "0.05-0.25 mg/kg or 1.25 mg/cat",
+    route: "PO",
+    frequency: "q12-24h",
+    uses: "Management of congestive heart failure and fluid retention; alternative loop diuretic to furosemide",
+    sideEffects: "Dehydration, hypokalemia, hyponatremia, azotemia and hypotension",
+    contraindications: "Anuria, severe dehydration and significant electrolyte depletion; use cautiously in renal dysfunction",
+    brands: ["UpCard", "Demadex"],
+    source: "Merck Veterinary Manual — Cardiac Medications of Dogs and Cats",
+    verificationStatus: "Verified"
+},
+
+"Epinephrine": {
+    class: "Sympathomimetic; Alpha and Beta Adrenergic Agonist",
+    dogDose: "0.01 mg/kg",
+    catDose: "0.01 mg/kg",
+    route: "IV or IO",
+    frequency: "CPR: every 3-5 minutes when indicated",
+    uses: "Cardiopulmonary resuscitation, anaphylaxis and severe hypotension",
+    sideEffects: "Tachycardia, arrhythmias, hypertension and increased myocardial oxygen demand",
+    contraindications: "Use cautiously in tachyarrhythmias and severe cardiovascular disease",
+    brands: ["Adrenaline", "Epinephrine"],
+    source: "RECOVER 2024 CPR Guidelines; Merck Veterinary Manual",
+    verificationStatus: "Verified (CPR dose)"
+},
+
+"Atropine": {
+    class: "Anticholinergic; Muscarinic Receptor Antagonist",
+    dogDose: "0.04-0.05 mg/kg",
+    catDose: "0.04-0.05 mg/kg",
+    route: "IV or IO",
+    frequency: "CPR: single early dose when indicated",
+    uses: "Symptomatic bradycardia and selected non-shockable cardiac arrest rhythms",
+    sideEffects: "Tachycardia, mydriasis, dry mucous membranes and reduced gastrointestinal motility",
+    contraindications: "Use cautiously in tachyarrhythmias and gastrointestinal obstruction",
+    brands: ["Atropen", "Atropine Sulphate"],
+    source: "RECOVER 2024 CPR Guidelines; Merck Veterinary Manual",
+    verificationStatus: "Verified (CPR dose)"
+},
+
+"Vasopressin": {
+    class: "Vasopressor; Vasopressin V1 Receptor Agonist",
+    dogDose: "0.8 U/kg",
+    catDose: "0.8 U/kg",
+    route: "IV or IO",
+    frequency: "CPR: alternative vasopressor according to resuscitation protocol",
+    uses: "Cardiopulmonary resuscitation and selected cases of vasodilatory shock",
+    sideEffects: "Peripheral vasoconstriction, reduced tissue perfusion and possible ischemia",
+    contraindications: "Use cautiously in peripheral vascular disease and conditions with compromised tissue perfusion",
+    brands: ["Pitressin", "Vasopressin"],
+    source: "RECOVER 2024 CPR Guidelines",
+    verificationStatus: "Verified (CPR dose)"
+},
+
+"Diazepam": {
+    class: "Benzodiazepine; GABA-A Receptor Positive Allosteric Modulator",
+    dogDose: "0.5 mg/kg IV; 1-2 mg/kg rectally",
+    catDose: "0.5 mg/kg IV; 1-2 mg/kg rectally",
+    route: "IV or PR",
+    frequency: "May repeat IV bolus every 5-10 minutes when indicated",
+    uses: "Status epilepticus, acute seizures and muscle relaxation",
+    sideEffects: "Sedation, ataxia, respiratory depression and paradoxical excitation",
+    contraindications: "Use cautiously in severe respiratory depression and hepatic dysfunction",
+    brands: ["Valium", "Calmpose"],
+    source: "Merck Veterinary Manual — Anticonvulsants for Emergency Treatment of Seizures",
+    verificationStatus: "Verified"
+},
+
+"Midazolam": {
+    class: "Benzodiazepine; GABA-A Receptor Positive Allosteric Modulator",
+    dogDose: "0.1-0.25 mg/kg IV; 0.2 mg/kg IN",
+    catDose: "0.1-0.25 mg/kg IV; intranasal use is protocol-dependent",
+    route: "IV or IN",
+    frequency: "May repeat according to seizure response and emergency protocol",
+    uses: "Status epilepticus, acute seizures and emergency sedation",
+    sideEffects: "Sedation, ataxia, respiratory depression and paradoxical excitation",
+    contraindications: "Use cautiously in severe respiratory or cardiovascular compromise",
+    brands: ["Dormicum", "Midazolam"],
+    source: "Merck Veterinary Manual; ACVIM Consensus Statement on Status Epilepticus",
+    verificationStatus: "Verified (species and route dependent)"
+},
+
+"Dextrose 50%": {
+    class: "Hypertonic Glucose Solution",
+    dogDose: "0.5-1 mL/kg of 50% solution, diluted before IV administration",
+    catDose: "0.5-1 mL/kg of 50% solution, diluted before IV administration",
+    route: "IV or IO",
+    frequency: "Single bolus; repeat only after blood glucose reassessment",
+    uses: "Emergency treatment of symptomatic hypoglycemia",
+    sideEffects: "Hyperglycemia, phlebitis, hemolysis and tissue injury following extravasation",
+    contraindications: "Avoid unnecessary administration in normoglycemic or hyperglycemic patients; use cautiously in insulinoma",
+    brands: ["Dextrose 50%", "Glucose 50%"],
+    source: "2024 AAHA Fluid Therapy Guidelines; Merck Veterinary Manual",
+    verificationStatus: "Verified (dilution and glucose monitoring essential)"
+},
+
+"Calcium Gluconate": {
+    class: "Calcium Supplement; Electrolyte Replacement",
+    dogDose: "10% solution: 0.5-1.5 mL/kg IV slowly",
+    catDose: "10% solution: 0.5-1.5 mL/kg IV slowly",
+    route: "IV",
+    frequency: "Slow administration over 10-30 minutes; guided by ECG and clinical response",
+    uses: "Acute hypocalcemia, puerperal eclampsia and cardioprotection in hyperkalemia",
+    sideEffects: "Bradycardia, arrhythmias, hypercalcemia and tissue injury after extravasation",
+    contraindications: "Hypercalcemia; use cautiously in cardiac disease and renal dysfunction",
+    brands: ["Calcium Sandoz", "Calcium Gluconate"],
+    source: "Merck Veterinary Manual — Hypocalcemia in Dogs and Cats",
+    verificationStatus: "Verified (ECG monitoring required)"
+},
+
+"Sodium Bicarbonate": {
+    class: "Systemic Alkalinizing Agent; Buffer",
+    dogDose: "1 mEq/kg IV when specifically indicated",
+    catDose: "1 mEq/kg IV when specifically indicated",
+    route: "IV",
+    frequency: "As indicated by blood gas and electrolyte assessment",
+    uses: "Selected cases of severe metabolic acidosis and prolonged CPR with appropriate indication",
+    sideEffects: "Metabolic alkalosis, hypernatremia, hypokalemia and paradoxical intracellular acidosis",
+    contraindications: "Alkalosis and situations without an appropriate indication; ensure adequate ventilation",
+    brands: ["Sodamint", "Sodium Bicarbonate"],
+    source: "Merck Veterinary Manual — CPR of Small Animals",
+    verificationStatus: "Verified (not for routine CPR use)"
+},
+
+"Naloxone": {
+    class: "Opioid Antagonist; Mu, Kappa and Delta Receptor Antagonist",
+    dogDose: "0.01-0.04 mg/kg IV",
+    catDose: "0.01-0.04 mg/kg IV",
+    route: "IV, IM or IN",
+    frequency: "Repeat as needed according to clinical response",
+    uses: "Reversal of opioid-induced respiratory depression and CNS depression",
+    sideEffects: "Acute withdrawal signs, agitation, tachycardia and recurrence of pain",
+    contraindications: "Use cautiously in opioid-dependent patients and monitor for recurrence of respiratory depression",
+    brands: ["Narcan", "Naloxone"],
+    source: "Merck Veterinary Manual — Opioid Toxicoses in Animals; RECOVER Guidelines",
+    verificationStatus: "Verified"
+},
+
+"Flumazenil": {
+    class: "Benzodiazepine Receptor Antagonist",
+    dogDose: "0.01 mg/kg IV",
+    catDose: "0.01 mg/kg IV",
+    route: "IV",
+    frequency: "May repeat according to response and monitoring protocol",
+    uses: "Reversal of benzodiazepine-induced sedation and respiratory or CNS depression",
+    sideEffects: "Seizures, agitation, vomiting and resedation",
+    contraindications: "Use cautiously in patients with seizure disorders or chronic benzodiazepine exposure",
+    brands: ["Anexate", "Flumazenil"],
+    source: "RECOVER 2024 CPR Guidelines; Merck Veterinary Manual",
+    verificationStatus: "Verified (monitoring required)"
+},
+
+"Neostigmine": {
+    class: "Reversible Acetylcholinesterase Inhibitor",
+    dogDose: "0.02-0.04 mg/kg",
+    catDose: "0.02-0.04 mg/kg",
+    route: "IV",
+    frequency: "Single dose for neuromuscular blockade reversal; reassess response",
+    uses: "Reversal of non-depolarizing neuromuscular blockade after anesthesia",
+    sideEffects: "Bradycardia, salivation, bronchial secretions, vomiting and muscle fasciculations",
+    contraindications: "Mechanical intestinal or urinary obstruction; use cautiously in bradycardia and bronchospasm",
+    brands: ["Prostigmin", "Neostigmine"],
+    source: "Merck Veterinary Manual — Neuromuscular Blocking Agents for Animals",
+    verificationStatus: "Verified (administer with atropine or glycopyrrolate)"
+},
+
+"Pralidoxime": {
+    class: "Cholinesterase Reactivator; Oxime Antidote",
+    dogDose: "20-50 mg/kg",
+    catDose: "20-50 mg/kg",
+    route: "Slow IV or IM",
+    frequency: "May repeat according to clinical response and poisoning severity",
+    uses: "Treatment of organophosphate poisoning; reactivates inhibited acetylcholinesterase",
+    sideEffects: "Tachycardia, muscle weakness, hypertension and vomiting",
+    contraindications: "Limited benefit in carbamate poisoning; efficacy decreases with delayed administration",
+    brands: ["2-PAM", "Protopam"],
+    source: "MSD Veterinary Manual — Organophosphate Toxicosis in Animals",
+    verificationStatus: "Verified (early administration is important)"
+},
+
+"N-Acetylcysteine": {
+    class: "Glutathione Precursor; Antioxidant",
+    dogDose: "Loading: 140 mg/kg; maintenance: 70 mg/kg",
+    catDose: "Loading: 140 mg/kg; maintenance: 70 mg/kg",
+    route: "PO or IV",
+    frequency: "Loading dose followed by 70 mg/kg q6h for 6-7 doses",
+    uses: "Antidote for acetaminophen toxicity; replenishes hepatic glutathione",
+    sideEffects: "Nausea, vomiting and hypersensitivity-like reactions with IV administration",
+    contraindications: "Use cautiously in patients with a history of hypersensitivity",
+    brands: ["Mucomyst", "Acetadote", "Parvolex"],
+    source: "IVIS Veterinary Toxicology; VCA Animal Hospitals — Acetylcysteine",
+    verificationStatus: "Verified"
+},
+
+"Vitamin K1": {
+    class: "Fat-Soluble Vitamin; Coagulation Factor Cofactor",
+    dogDose: "Initial: 2.2 mg/kg SC; oral maintenance: 1.1 mg/kg",
+    catDose: "Initial: 2.2 mg/kg SC; oral maintenance: 1.1 mg/kg",
+    route: "SC or PO",
+    frequency: "Initial dose followed by oral treatment q12h; duration depends on rodenticide involved",
+    uses: "Antidote for anticoagulant rodenticide poisoning; restores synthesis of vitamin K-dependent clotting factors",
+    sideEffects: "Injection-site reactions and rare hypersensitivity reactions",
+    contraindications: "Not useful for non-anticoagulant rodenticide poisoning or thrombocytopenia",
+    brands: ["Konakion", "Mephyton", "Aquamephyton"],
+    source: "Cornell University College of Veterinary Medicine — Vitamin K Therapy",
+    verificationStatus: "Verified (monitor PT and treatment duration)"
+},
+
+"Methylene Blue": {
+    class: "Antimethemoglobinemic Agent; Redox Dye",
+    dogDose: "4 mg/kg IV in a 1% solution (specialist-guided)",
+    catDose: "1.5 mg/kg IV in nitrite-induced methemoglobinemia (reported use)",
+    route: "Slow IV",
+    frequency: "Single dose; repeat only after reassessment",
+    uses: "Treatment of selected cases of methemoglobinemia, particularly nitrite toxicity",
+    sideEffects: "Heinz body formation, hemolytic anemia and paradoxical methemoglobinemia",
+    contraindications: "Avoid unnecessary or repeated doses; use extreme caution in cats",
+    brands: ["Methylene Blue Injection"],
+    source: "IVIS Veterinary Toxicology — Methemoglobin Producers",
+    verificationStatus: "Needs Review (limited veterinary evidence; species-specific toxicity)"
+},
+
+"Fomepizole": {
+    class: "Alcohol Dehydrogenase Inhibitor",
+    dogDose: "20 mg/kg initially IV; 15 mg/kg at 12 and 24h; 5 mg/kg at 36h",
+    catDose: "125 mg/kg initially IV; 31.3 mg/kg at 12, 24 and 36h",
+    route: "IV",
+    frequency: "Specific multi-dose protocol for ethylene glycol poisoning",
+    uses: "Antidote for ethylene glycol (antifreeze) poisoning; prevents formation of toxic metabolites",
+    sideEffects: "Vomiting, hypersalivation and CNS effects",
+    contraindications: "Requires very early administration; effectiveness decreases after toxic metabolites have formed",
+    brands: ["Antizol", "Fomepizole"],
+    source: "MSD Veterinary Manual — Ethylene Glycol Toxicosis in Animals",
+    verificationStatus: "Verified (species-specific protocol)"
+},
+
+"Deferoxamine": {
+    class: "Iron Chelating Agent",
+    dogDose: "40 mg/kg IM q4-8h or 15 mg/kg/h IV infusion",
+    catDose: "40 mg/kg IM q4-8h or 15 mg/kg/h IV infusion",
+    route: "IM or slow IV infusion",
+    frequency: "Continue according to serum iron levels, clinical response and urine colour",
+    uses: "Treatment of severe acute iron poisoning; chelates free iron for excretion",
+    sideEffects: "Hypotension, vomiting and hypersensitivity reactions",
+    contraindications: "Use cautiously in severe renal dysfunction; rapid IV administration may cause hypotension",
+    brands: ["Desferal", "Deferoxamine"],
+    source: "BSAVA Small Animal Formulary; MSD Veterinary Manual — Iron Toxicosis",
+    verificationStatus: "Verified (specialist monitoring required)"
+},
+
+"Protamine Sulfate": {
+    class: "Heparin Antagonist; Basic Protein",
+    dogDose: "Approximately 1 mg per 100 units of unfractionated heparin to be neutralized",
+    catDose: "Approximately 1 mg per 100 units of unfractionated heparin to be neutralized",
+    route: "Slow IV",
+    frequency: "Single calculated dose; adjust for time elapsed since heparin administration",
+    uses: "Reversal of excessive anticoagulant effect of unfractionated heparin",
+    sideEffects: "Hypotension, bradycardia, anaphylactoid reactions and pulmonary vascular effects",
+    contraindications: "Use cautiously in patients with previous protamine hypersensitivity",
+    brands: ["Protamine Sulfate Injection"],
+    source: "Veterinary Drug Handbook; DVM360 — Heparin Reversal",
+    verificationStatus: "Verified (dose depends on residual heparin)"
+},
+
+"Activated Charcoal": {
+    class: "Gastrointestinal Adsorbent",
+    dogDose: "1-2 g/kg",
+    catDose: "1-2 g/kg",
+    route: "PO or via gastric tube",
+    frequency: "Single dose; repeated doses only for selected toxins",
+    uses: "Gastrointestinal decontamination after ingestion of adsorbable toxic substances",
+    sideEffects: "Vomiting, aspiration, constipation, diarrhea and hypernatremia",
+    contraindications: "Unprotected airway, impaired consciousness, ileus and ingestion of substances not adsorbed by charcoal",
+    brands: ["Actidose", "Charcodote", "Activated Charcoal"],
+    source: "MSD Veterinary Manual — Principles of Toxicosis Treatment in Animals",
+    verificationStatus: "Verified (toxin-dependent use)"
+},
+
+"Lipid Emulsion 20%": {
+    class: "Intravenous Lipid Emulsion; Lipid Rescue Therapy",
+    dogDose: "Protocol-dependent; commonly 1.5 mL/kg IV bolus followed by 0.25 mL/kg/min infusion",
+    catDose: "Protocol-dependent; commonly 1.5 mL/kg IV bolus followed by 0.25 mL/kg/min infusion",
+    route: "IV",
+    frequency: "Bolus followed by controlled infusion; reassess clinical response",
+    uses: "Adjunctive treatment of selected lipophilic drug toxicities, including permethrin and local anesthetic toxicity",
+    sideEffects: "Lipemia, pancreatitis, fat overload and interference with laboratory testing",
+    contraindications: "Use cautiously in severe hyperlipidemia and disorders of lipid metabolism",
+    brands: ["Intralipid 20%", "Liposyn III"],
+    source: "MSPCA-Angell — Intravenous Lipids; Veterinary Poisons Information Service",
+    verificationStatus: "Needs Review (adjunctive therapy; protocol-dependent)"
+},
+
+"Hydroxocobalamin": {
+    class: "Cyanide Antidote; Vitamin B12a",
+    dogDose: "75-150 mg/kg IV",
+    catDose: "At least 70 mg/kg IV; specialist-guided",
+    route: "IV infusion",
+    frequency: "Single dose; repeat if necessary according to response",
+    uses: "Treatment of acute cyanide poisoning; binds cyanide to form cyanocobalamin",
+    sideEffects: "Red discoloration of urine, hypersensitivity reactions, GI upset and infusion-site reactions",
+    contraindications: "No absolute contraindication in life-threatening cyanide poisoning",
+    brands: ["Cyanokit", "Hydroxocobalamin"],
+    source: "MSD Veterinary Manual — Cyanide Poisoning in Animals",
+    verificationStatus: "Verified (species-specific evidence)"
+},
+
+"Sodium Thiosulfate": {
+    class: "Cyanide Antidote; Sulfur Donor",
+    dogDose: "At least 413 mg/kg IV",
+    catDose: "Veterinary dose not well established",
+    route: "Slow IV",
+    frequency: "Single administration; repeat if clinically indicated",
+    uses: "Cyanide poisoning; provides sulfur for conversion of cyanide into thiocyanate",
+    sideEffects: "Vomiting and hypotension",
+    contraindications: "Use cautiously in hypotension and renal dysfunction",
+    brands: ["Sodium Thiosulfate Injection"],
+    source: "MSD Veterinary Manual — Cyanide Poisoning in Animals",
+    verificationStatus: "Verified (species-specific evidence)"
+},
+
+"Calcium Disodium EDTA": {
+    class: "Heavy Metal Chelating Agent",
+    dogDose: "25 mg/kg IV or SC q6h for 2-5 days",
+    catDose: "27.5 mg/kg SC q6h for 5 days",
+    route: "IV or SC",
+    frequency: "Every 6 hours; treatment duration depends on species and response",
+    uses: "Chelation therapy for lead poisoning",
+    sideEffects: "Nephrotoxicity, injection-site pain and depletion of essential minerals",
+    contraindications: "Severe renal dysfunction; never substitute disodium EDTA for calcium disodium EDTA",
+    brands: ["Calcium Disodium Versenate", "CaEDTA"],
+    source: "MSD Veterinary Manual — Lead Poisoning in Animals",
+    verificationStatus: "Verified (renal monitoring required)"
+},
+
+"Succimer": {
+    class: "Heavy Metal Chelating Agent; DMSA",
+    dogDose: "10 mg/kg PO q8h for 10 days",
+    catDose: "Species-specific dose not sufficiently established",
+    route: "PO",
+    frequency: "Dogs: q8h for 10 days; reassess before repeating",
+    uses: "Chelation therapy for lead poisoning; also used in selected arsenic and mercury toxicities",
+    sideEffects: "Vomiting, diarrhea and possible liver enzyme elevation",
+    contraindications: "Use cautiously in hepatic or renal dysfunction",
+    brands: ["Chemet", "Succimer"],
+    source: "MSD Veterinary Manual — Lead Poisoning in Animals",
+    verificationStatus: "Verified (canine dose; feline dose requires review)"
+},
+
+"Cyproheptadine": {
+    class: "Serotonin and Histamine Receptor Antagonist",
+    dogDose: "1.1 mg/kg PO or PR",
+    catDose: "2-4 mg/cat PO or PR",
+    route: "PO or PR",
+    frequency: "Every 4-6 hours until clinical signs resolve",
+    uses: "Treatment of serotonin syndrome and selected serotonergic toxicoses",
+    sideEffects: "Sedation, dry mouth, tachycardia and GI disturbances",
+    contraindications: "Use cautiously in glaucoma, urinary retention and GI obstruction",
+    brands: ["Periactin", "Ciplactin"],
+    source: "MSD Veterinary Manual — Toxicoses From Human Antidepressants",
+    verificationStatus: "Verified"
+},
+
+"Methocarbamol": {
+    class: "Centrally Acting Skeletal Muscle Relaxant",
+    dogDose: "50-100 mg/kg IV or PO",
+    catDose: "50-100 mg/kg IV or PO",
+    route: "Slow IV or PO",
+    frequency: "Every 6-8 hours as needed; maximum 330 mg/kg/day",
+    uses: "Control of severe muscle tremors and rigidity associated with toxicities such as tremorgenic mycotoxins and pyrethroids",
+    sideEffects: "Sedation, weakness, ataxia and respiratory depression at high doses",
+    contraindications: "Use cautiously in respiratory depression and severe CNS depression",
+    brands: ["Robaxin", "Methocarbamol"],
+    source: "MSD Veterinary Manual — Toxicoses From Human Recreational Drugs",
+    verificationStatus: "Verified"
+},
+
+"Dimercaprol": {
+    class: "Heavy Metal Chelating Agent; British Anti-Lewisite",
+    dogDose: "2.5-5 mg/kg IM",
+    catDose: "2.5-5 mg/kg IM",
+    route: "IM",
+    frequency: "Every 4 hours for 2 days; every 8 hours on day 3; then every 12 hours for 10 days",
+    uses: "Treatment of selected arsenic and heavy metal poisonings",
+    sideEffects: "Painful injection, tachycardia, hypertension, salivation and vomiting",
+    contraindications: "Use cautiously in renal dysfunction; avoid in iron or cadmium poisoning",
+    brands: ["BAL", "Dimercaprol"],
+    source: "MSD Veterinary Manual — Arsenical Toxicosis in Animals",
+    verificationStatus: "Verified (specialist-supervised treatment)"
+},
+
+"Sodium Nitrite": {
+    class: "Cyanide Antidote; Methemoglobin Inducer",
+    dogDose: "10-20 mg/kg IV slowly",
+    catDose: "Species-specific dose not sufficiently established",
+    route: "Slow IV",
+    frequency: "Single dose; guided by methemoglobin assessment",
+    uses: "Cyanide poisoning; induces methemoglobin which binds cyanide",
+    sideEffects: "Methemoglobinemia, hypotension and reduced oxygen-carrying capacity",
+    contraindications: "Avoid when nitrate or nitrite poisoning is suspected; use cautiously in hypoxia",
+    brands: ["Sodium Nitrite Injection"],
+    source: "MSD Veterinary Manual — Cyanide Poisoning in Animals",
+    verificationStatus: "Verified (species-specific evidence)"
+},
+
+"Pyridoxine": {
+    class: "Vitamin B6; Isoniazid Antidote",
+    dogDose: "71 mg/kg IV if ingested amount is unknown; if known, dose mg-for-mg with isoniazid",
+    catDose: "Species-specific dose not sufficiently established",
+    route: "Slow IV infusion",
+    frequency: "Single initial dose; reassess persistent seizures and CNS toxicity",
+    uses: "Antidote for isoniazid poisoning; restores GABA synthesis and controls seizures",
+    sideEffects: "Generally well tolerated in acute antidotal use; excessive dosing may cause adverse neurological effects",
+    contraindications: "No absolute contraindication in life-threatening isoniazid poisoning",
+    brands: ["Vitamin B6", "Pyridoxine Hydrochloride"],
+    source: "Clinicians Brief — Isoniazid Toxicosis in Dogs",
+    verificationStatus: "Verified (canine dose)"
+},
+
+"D-Penicillamine": {
+    class: "Heavy Metal Chelating Agent",
+    dogDose: "Lead poisoning: 30-110 mg/kg/day PO divided q6-8h for 1-2 weeks",
+    catDose: "125 mg/cat PO q12h for 5 days (reported lead poisoning regimen)",
+    route: "PO",
+    frequency: "Species- and toxin-specific treatment duration",
+    uses: "Chelation therapy for selected lead and arsenic poisonings",
+    sideEffects: "Vomiting, nephrotoxicity, anorexia and hematological abnormalities",
+    contraindications: "Avoid in pregnancy; do not start lead treatment until GI lead sources have been removed",
+    brands: ["Cuprimine", "Depen"],
+    source: "MSD Veterinary Manual — Lead Poisoning and Arsenical Toxicosis in Animals",
+    verificationStatus: "Verified (toxin-specific dosing)"
 }
+,
+
+"Ethanol": {
+    class: "Alcohol Dehydrogenase Inhibitor; Competitive Antidote",
+    dogDose: "20% solution: 5.5 mL/kg IV q4h for 5 doses, then q6h for 4 doses",
+    catDose: "20% solution: 5 mL/kg IV q6h for 5 doses, then q8h for 4 doses",
+    route: "IV (diluted solution)",
+    frequency: "Species-specific protocol for ethylene glycol poisoning",
+    uses: "Alternative antidote for ethylene glycol poisoning when fomepizole is unavailable",
+    sideEffects: "CNS depression, respiratory depression, hypoglycemia and metabolic complications",
+    contraindications: "Use cautiously in patients with CNS depression and respiratory compromise",
+    brands: ["Medical Grade Ethanol"],
+    source: "MSD Veterinary Manual — Ethylene Glycol Toxicosis in Animals",
+    verificationStatus: "Verified (requires intensive monitoring)"
+},
+
+"Mannitol": {
+    class: "Osmotic Diuretic",
+    dogDose: "0.5-1 g/kg IV over 15-30 minutes",
+    catDose: "0.5-1 g/kg IV over 15-30 minutes",
+    route: "IV",
+    frequency: "Repeat only after reassessment of intracranial pressure and hydration",
+    uses: "Reduction of increased intracranial pressure and cerebral edema",
+    sideEffects: "Dehydration, electrolyte disturbances, hypotension and acute kidney injury",
+    contraindications: "Hypovolemia, anuria and severe dehydration",
+    brands: ["Osmitrol", "Mannitol Injection"],
+    source: "2024 AAHA Fluid Therapy Guidelines",
+    verificationStatus: "Verified"
+},
+
+"Hypertonic Saline": {
+    class: "Hyperosmolar Crystalloid Solution",
+    dogDose: "7.2% NaCl: 1-6 mL/kg IV over approximately 15 minutes",
+    catDose: "7.2% NaCl: 1-6 mL/kg IV over approximately 15 minutes",
+    route: "IV",
+    frequency: "Single bolus; repeat only after electrolyte and clinical reassessment",
+    uses: "Management of increased intracranial pressure, cerebral edema and selected cases of hypovolemic shock",
+    sideEffects: "Hypernatremia, hyperchloremia, fluid overload and electrolyte disturbances",
+    contraindications: "Use cautiously in hypernatremia, severe dehydration and cardiac dysfunction",
+    brands: ["Hypertonic Saline 7.2%", "NaCl Injection"],
+    source: "2024 AAHA Fluid Therapy Guidelines",
+    verificationStatus: "Verified (serum sodium monitoring required)"
+},
+
+"Levetiracetam": {
+    class: "Anticonvulsant; SV2A Ligand",
+    dogDose: "60 mg/kg IV loading dose",
+    catDose: "60 mg/kg IV loading dose",
+    route: "IV",
+    frequency: "Single loading dose followed by maintenance therapy as indicated",
+    uses: "Emergency management of status epilepticus and cluster seizures",
+    sideEffects: "Sedation, ataxia, lethargy and occasional gastrointestinal disturbances",
+    contraindications: "Use cautiously in renal dysfunction; dose adjustment may be required",
+    brands: ["Keppra", "Levepsy"],
+    source: "ACVIM Consensus Statement on Status Epilepticus and Cluster Seizures",
+    verificationStatus: "Verified (emergency loading dose)"
+},
+
+"Phenobarbital": {
+    class: "Barbiturate; GABA-A Receptor Modulator",
+    dogDose: "Total loading dose: 16-20 mg/kg IV, divided into smaller doses",
+    catDose: "Total loading dose: 16-20 mg/kg IV, divided into smaller doses",
+    route: "Slow IV",
+    frequency: "Divided loading doses with cardiorespiratory monitoring",
+    uses: "Control of status epilepticus and recurrent seizures",
+    sideEffects: "Sedation, respiratory depression, hypotension and ataxia",
+    contraindications: "Severe respiratory depression and significant hepatic dysfunction",
+    brands: ["Gardenal", "Luminal"],
+    source: "MSD Veterinary Manual — Anticonvulsants for Emergency Treatment of Seizures",
+    verificationStatus: "Verified (loading protocol; monitoring essential)"
+},
+
+"Propofol": {
+    class: "Intravenous General Anesthetic; GABA-A Agonist",
+    dogDose: "1-3.5 mg/kg IV to effect; CRI 0.1-0.25 mg/kg/min",
+    catDose: "1-3.5 mg/kg IV to effect; CRI 0.1-0.25 mg/kg/min",
+    route: "IV",
+    frequency: "Titrate to effect; CRI duration according to clinical response",
+    uses: "Induction of anesthesia and control of refractory status epilepticus",
+    sideEffects: "Apnea, hypotension, bradycardia and respiratory depression",
+    contraindications: "Use cautiously in cardiovascular instability and severe respiratory compromise; repeated administration in cats may cause Heinz body anemia",
+    brands: ["Diprivan", "Recofol"],
+    source: "Basic Triage in Dogs and Cats — Emergency Seizure Management",
+    verificationStatus: "Verified (anesthetic monitoring required)"
+},
+
+"Glycopyrrolate": {
+    class: "Anticholinergic; Muscarinic Receptor Antagonist",
+    dogDose: "0.005-0.01 mg/kg",
+    catDose: "0.005-0.01 mg/kg",
+    route: "IV or IM",
+    frequency: "Single dose; repeat only after cardiovascular reassessment",
+    uses: "Management of selected vagally mediated bradycardia and reduction of excessive secretions",
+    sideEffects: "Tachycardia, reduced gastrointestinal motility, dry mucous membranes and urinary retention",
+    contraindications: "Use cautiously in tachyarrhythmias and gastrointestinal obstruction",
+    brands: ["Robinul", "Glycopyrrolate Injection"],
+    source: "MSPCA-Angell — Anticholinergics in Dogs and Cats",
+    verificationStatus: "Verified"
+},
+
+"Terbutaline": {
+    class: "Selective Beta-2 Adrenergic Agonist",
+    dogDose: "0.01 mg/kg SC for selected symptomatic bradycardia protocols",
+    catDose: "0.01 mg/kg SC for selected symptomatic bradycardia protocols",
+    route: "SC or PO",
+    frequency: "SC q4h in selected emergency protocols",
+    uses: "Selected cases of symptomatic bradycardia and bronchoconstriction",
+    sideEffects: "Tachycardia, tremors, restlessness and hypokalemia",
+    contraindications: "Use cautiously in tachyarrhythmias and cardiovascular disease",
+    brands: ["Bricanyl", "Terbutaline"],
+    source: "Basic Triage in Dogs and Cats — Bradyarrhythmia Management",
+    verificationStatus: "Verified (indication-specific use)"
+},
+
+"Dantrolene": {
+    class: "Direct-Acting Skeletal Muscle Relaxant; Ryanodine Receptor Antagonist",
+    dogDose: "2-3 mg/kg IV (malignant hyperthermia protocol)",
+    catDose: "2-3 mg/kg IV (specialist-guided)",
+    route: "IV",
+    frequency: "Initial dose; further administration guided by temperature and clinical response",
+    uses: "Treatment of malignant hyperthermia and severe muscle hypermetabolism",
+    sideEffects: "Muscle weakness, respiratory depression, gastrointestinal disturbances and hepatotoxicity",
+    contraindications: "Use cautiously in pre-existing hepatic dysfunction and respiratory weakness",
+    brands: ["Dantrium", "Revonto"],
+    source: "Veterinary Anesthesia and Analgesia — Malignant Hyperthermia Management",
+    verificationStatus: "Needs Review (species-specific protocol)"
+},
+
+"Thiamine": {
+    class: "Vitamin B1; Water-Soluble Vitamin",
+    dogDose: "10-25 mg per animal",
+    catDose: "25-100 mg per animal",
+    route: "SC or IM",
+    frequency: "Daily; duration according to clinical response and underlying deficiency",
+    uses: "Treatment of thiamine deficiency and supportive management of selected toxicities",
+    sideEffects: "Rare hypersensitivity reactions and injection-site reactions",
+    contraindications: "No major contraindication at therapeutic doses; use cautiously in patients with previous hypersensitivity",
+    brands: ["Benerva", "Thiamine Hydrochloride"],
+    source: "MSD Veterinary Manual — Thiamine Deficiency in Animals",
+    verificationStatus: "Needs Review (dose varies with species and indication)"
+}
+
+
+
 
 
 
