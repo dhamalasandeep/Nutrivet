@@ -112,7 +112,6 @@ Search
 
 </div>
 
-<div class="container">
 
 
 <div class="container">
@@ -214,7 +213,72 @@ Preventive Healthcare Toolkit
     </p>
 
 </div>
+</div>
     
+<!-- QUICK VETERINARY TOOLS -->
+
+<div class="quick-tools-section">
+
+    <h2>⚡ Quick Veterinary Tools</h2>
+
+    <div class="quick-tools-grid">
+
+        <div class="quick-tool-card"
+             onclick="openDoseCalculator()"
+             style="cursor:pointer;">
+
+            <span>🧮</span>
+            <p>Dose Calculator</p>
+            <small>▶ Open Calculator</small>
+
+        </div>
+
+        <div class="quick-tool-card">
+            <span>🐕</span>
+            <p>BCS Score</p>
+            <small>Coming Soon</small>
+        </div>
+
+        <div class="quick-tool-card">
+            <span>❤️</span>
+            <p>Vital Signs</p>
+            <small>Coming Soon</small>
+        </div>
+
+        <div class="quick-tool-card">
+            <span>🔬</span>
+            <p>Lab Values</p>
+            <small>Coming Soon</small>
+        </div>
+
+        <div class="quick-tool-card">
+            <span>🐾</span>
+            <p>Breed Guide</p>
+            <small>Coming Soon</small>
+        </div>
+
+        <div class="quick-tool-card">
+            <span>🚑</span>
+            <p>First Aid</p>
+            <small>Coming Soon</small>
+        </div>
+
+        <div class="quick-tool-card">
+            <span>☠️</span>
+            <p>Toxic Foods</p>
+            <small>Coming Soon</small>
+        </div>
+
+        <div class="quick-tool-card">
+            <span>🔔</span>
+            <p>Pet Reminder</p>
+            <small>Coming Soon</small>
+        </div>
+
+    </div>
+
+</div>
+
 
 
     
@@ -340,6 +404,7 @@ Preventive Healthcare Toolkit
         style="display:none;">
     📄 Download PDF Report
 </button>
+
 <section class="developer-section">
     <h2>About the Developer</h2>
     <p>
@@ -359,6 +424,55 @@ Preventive Healthcare Toolkit
 
 
 </div>
+<!-- DOSE CALCULATOR -->
+<div class="card" id="doseCalculatorSection"
+     style="display:none;">
+
+    <h2>🧮 Veterinary Dose Calculator</h2>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+            <label>Animal Weight (kg)</label>
+            <input type="number" id="doseWeight"
+                   step="0.1" min="0.01">
+        </div>
+
+        <div class="form-group">
+            <label>Prescribed Dose (mg/kg)</label>
+            <input type="number" id="prescribedDose"
+                   step="0.01" min="0.001">
+        </div>
+
+        <div class="form-group">
+            <label>Drug Concentration (mg/mL)</label>
+            <input type="number" id="drugConcentration"
+                   step="0.01" min="0.001">
+        </div>
+
+        <div class="form-group">
+            <label>Route</label>
+            <select id="doseRoute">
+                <option value="PO">Oral (PO)</option>
+                <option value="IM">Intramuscular (IM)</option>
+                <option value="IV">Intravenous (IV)</option>
+                <option value="SC">Subcutaneous (SC)</option>
+            </select>
+        </div>
+
+    </div>
+
+    <button onclick="calculateDose()">
+        Calculate Dose
+    </button>
+
+    <div id="doseResult"></div>
+
+    <button onclick="goHomeAll()">
+        🏠 Back to Home
+    </button>
+
+</div>
 <details class="accordion">
 
 <summary>📚 References Used</summary>
@@ -376,6 +490,7 @@ Preventive Healthcare Toolkit
 
 </details>
 <details class="accordion">
+
 
 <summary>⚠️ Disclaimer</summary>
 

@@ -3153,21 +3153,21 @@ document.addEventListener("click", function (event) {
 // =====================================
 
 function goHomeAll() {
-    // Hide special pages
+
     const vaccinePage = document.getElementById("vaccinePage");
     const drugPage = document.getElementById("drugPage");
     const nutritionSection = document.getElementById("nutritionSection");
+    const doseCalculator = document.getElementById("doseCalculatorSection");
 
     if (vaccinePage) vaccinePage.style.display = "none";
     if (drugPage) drugPage.style.display = "none";
     if (nutritionSection) nutritionSection.style.display = "none";
+    if (doseCalculator) doseCalculator.style.display = "none";
 
-    // Restore the main dashboard containers
     document.querySelectorAll(".container").forEach(function (container) {
         container.style.display = "block";
     });
 
-    // Reset drug navigation
     drugNavigationStack = [];
 
     window.scrollTo({
@@ -3206,3 +3206,52 @@ document.addEventListener("click", function(event) {
     }
 
 });
+// DOSE CALCULATOR
+
+function openDoseCalculator() {
+
+    document.querySelectorAll(".container").forEach(function (container) {
+        container.style.display = "none";
+    });
+
+    document.getElementById("vaccinePage").style.display = "none";
+    document.getElementById("drugPage").style.display = "none";
+
+    document.getElementById("doseCalculatorSection").style.display = "block";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+function calculateDose() {
+
+    const weight = parseFloat(document.getElementById("doseWeight").value);
+    const dose = parseFloat(document.getElementById("prescribedDose").value);
+    const concentration = parseFloat(document.getElementById("drugConcentration").value);
+    const route = document.getElementById("doseRoute").value;
+
+    const result = document.getElementById("doseResult");
+
+    if (
+        !Number.isFinite(weight) || weight <= 0 ||
+        !Number.isFinite(dose) || dose <= 0 ||
+        !Number.isFinite(concentration) || concentration <= 0
+    ) {
+        result.innerHTML = "<p style='color:red;'>Please enter valid positive values in all fields.</p>";
+        return;
+    }
+
+    const totalDose = weight * dose;
+    const volume = totalDose / concentration;
+
+    result.innerHTML = `
+        <div class="result-card">
+            <h3>Calculation Result</h3>
+            <p><strong>Total Dose:</strong> ${totalDose.toFixed(2)} mg</p>
+            <p><strong>Required Volume:</strong> ${volume.toFixed(2)} mL</p>
+            <p><strong>Route:</strong> ${route}</p>
+        </div>
+    `;
+}

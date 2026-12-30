@@ -737,3 +737,183 @@ font-size:16px;
         padding: 18px 10px;
     }
 }
+
+/* Dashboard icon size improvement */
+
+.dashboard .card-image {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 12px;
+    border-radius: 12px;
+}
+
+/* Mobile view */
+
+@media (max-width: 768px) {
+
+    .dashboard .card-image {
+        width: 58px;
+        height: 58px;
+        margin: 0 auto 10px;
+    }
+
+}
+
+/* Compact Dashboard Cards */
+
+.dashboard .feature-card {
+    padding: 12px;
+    border-radius: 16px;
+    min-height: unset;
+}
+
+.dashboard .feature-card h3 {
+    font-size: 15px;
+    line-height: 1.35;
+    margin: 6px 0;
+}
+
+.dashboard .feature-card p {
+    font-size: 12px;
+    line-height: 1.4;
+    margin: 6px 0;
+}
+
+.dashboard .feature-card .start-link {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* Mobile card spacing */
+
+@media (max-width: 768px) {
+
+    .dashboard {
+        gap: 10px;
+    }
+
+    .dashboard .feature-card {
+        padding: 10px;
+    }
+
+    .dashboard .feature-card h3 {
+        font-size: 14px;
+    }
+
+    .dashboard .feature-card p {
+        font-size: 11px;
+    }
+
+}
+
+/* =================================
+   QUICK VETERINARY TOOLS
+================================= */
+
+.quick-tools-section {
+    margin: 25px 0;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.quick-tools-section h2 {
+    color: #1E3A8A;
+    font-size: 21px;
+    margin: 0 0 18px;
+}
+
+.quick-tools-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.quick-tool-card {
+    background: #f0f7ff;
+    border: 1px solid #e0edfa;
+    border-radius: 15px;
+    padding: 13px 5px;
+    text-align: center;
+    min-width: 0;
+}
+
+.quick-tool-card span {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.quick-tool-card p {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1E3A8A;
+    margin: 0 0 5px;
+    line-height: 1.3;
+}
+
+.quick-tool-card small {
+    font-size: 9px;
+    color: #8493a7;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    .quick-tools-section {
+        padding: 14px;
+        margin: 18px 0;
+    }
+
+    .quick-tools-section h2 {
+        font-size: 18px;
+    }
+
+    .quick-tools-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .quick-tool-card {
+        padding: 12px 3px;
+        border-radius: 13px;
+    }
+
+    .quick-tool-card span {
+        font-size: 22px;
+    }
+
+    .quick-tool-card p {
+        font-size: 10px;
+    }
+
+    .quick-tool-card small {
+        font-size: 8px;
+    }
+
+}
+/* QUICK TOOLS - 4 CARDS PER ROW */
+
+.quick-tools-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 12px;
+    width: 100%;
+}
+
+.quick-tool-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+    .quick-tools-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 8px;
+    }
+}
