@@ -233,17 +233,24 @@ Preventive Healthcare Toolkit
 
         </div>
 
-        <div class="quick-tool-card">
-            <span>🐕</span>
-            <p>BCS Score</p>
-            <small>Coming Soon</small>
-        </div>
+       <div class="quick-tool-card"
+     onclick="openBCSCalculator()"
+     style="cursor:pointer;">
 
-        <div class="quick-tool-card">
-            <span>❤️</span>
-            <p>Vital Signs</p>
-            <small>Coming Soon</small>
-        </div>
+    <span>🐕</span>
+    <p>BCS Score</p>
+    <small>▶ Open Calculator</small>
+
+</div>
+<div class="quick-tool-card"
+     onclick="openVitalSigns()"
+     style="cursor:pointer;">
+
+    <span>🩺</span>
+    <p>Vital Signs Monitor</p>
+    <small>▶ Open Monitor</small>
+
+</div>
 
         <div class="quick-tool-card">
             <span>🔬</span>
@@ -473,6 +480,261 @@ Preventive Healthcare Toolkit
     </button>
 
 </div>
+
+
+<!-- BCS SCORE CALCULATOR -->
+<div class="card" id="bcsCalculatorSection"
+     style="display:none;">
+
+    <h2>🐾 Body Condition Score Calculator</h2>
+
+    <p>Assess the body condition of your animal using the 9-point scale.</p>
+
+    <div class="form-grid">
+
+        <div class="form-group">
+            <label>Animal Species</label>
+            <select id="bcsSpecies">
+                <option value="Dog">Dog</option>
+                <option value="Cat">Cat</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Body Condition Score (1–9)</label>
+            <select id="bcsScore">
+                <option value="">Select BCS</option>
+                <option value="1">1 - Emaciated</option>
+                <option value="2">2 - Very Thin</option>
+                <option value="3">3 - Thin</option>
+                <option value="4">4 - Ideal (Lean)</option>
+                <option value="5">5 - Ideal</option>
+                <option value="6">6 - Slightly Over Ideal</option>
+                <option value="7">7 - Overweight</option>
+                <option value="8">8 - Obese</option>
+                <option value="9">9 - Severely Obese</option>
+            </select>
+        </div>
+
+    </div>
+
+    <button onclick="calculateBCS()">
+        Calculate BCS
+    </button>
+
+    <div id="bcsResult"></div>
+
+    <div class="bcs-guidelines">
+
+        <h3>📋 BCS Assessment Guide</h3>
+
+        <div class="form-grid">
+
+            <div class="result-card">
+                <h4>1–3: Underweight</h4>
+                <p>Ribs, lumbar vertebrae and pelvic bones may be easily visible or palpable. Minimal body fat.</p>
+            </div>
+
+            <div class="result-card">
+                <h4>4–5: Ideal</h4>
+                <p>Ribs easily palpable with minimal fat covering. Visible waist and abdominal tuck.</p>
+            </div>
+
+            <div class="result-card">
+                <h4>6–7: Overweight</h4>
+                <p>Ribs palpable with increased fat covering. Waist less prominent and abdominal tuck reduced.</p>
+            </div>
+
+            <div class="result-card">
+                <h4>8–9: Obese</h4>
+                <p>Ribs difficult to palpate due to excess fat. Waist absent and abdominal fat deposits prominent.</p>
+            </div>
+
+        </div>
+
+        <p>
+            <small>
+            Use visual inspection and palpation together.
+            Assess species-specific anatomical features.
+            </small>
+        </p>
+
+    </div>
+
+    <button onclick="goHomeAll()">
+        🏠 Back to Home
+    </button>
+
+</div>
+
+<!-- VITAL SIGNS MONITOR -->
+<div class="card" id="vitalSignsSection" style="display:none;">
+
+    <h2>🩺 Veterinary Vital Signs Monitor</h2>
+    <p>Monitor and assess essential physiological parameters.</p>
+
+    <!-- ANIMAL SELECTION -->
+    <div class="form-grid">
+
+        <div class="form-group">
+            <label>Animal Species</label>
+           <select id="vsSpecies" onchange="updateVSAnimal()">
+                <option value="Dog">Dog</option>
+                <option value="Cat">Cat</option>
+                <option value="Cattle">Cattle</option>
+                <option value="Buffalo">Buffalo</option>
+                <option value="Sheep">Sheep</option>
+                <option value="Goat">Goat</option>
+                <option value="Horse">Horse</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Animal Name (Optional)</label>
+            <input type="text" id="vsAnimalName"
+                   placeholder="Enter animal name">
+        </div>
+
+    </div>
+
+    <!-- ANIMAL VISUAL -->
+    <div class="vs-animal-display">
+        <div id="vsAnimalIcon">🐕</div>
+        <h3 id="vsAnimalLabel">Dog</h3>
+        <p>Vital Signs Assessment</p>
+    </div>
+
+<!-- NORMAL REFERENCE RANGE PREVIEW -->
+<div class="vs-reference-preview">
+
+    <h3>📋 Normal Vital Signs Reference</h3>
+
+    <div class="vs-reference-grid">
+
+        <div>
+            <span>🌡️ Temperature</span>
+            <strong id="vsRefTemp">--</strong>
+            <small>°C</small>
+        </div>
+
+        <div>
+            <span>❤️ Heart Rate</span>
+            <strong id="vsRefHeart">--</strong>
+            <small>BPM</small>
+        </div>
+
+        <div>
+            <span>🫁 Respiratory Rate</span>
+            <strong id="vsRefResp">--</strong>
+            <small>Breaths/min</small>
+        </div>
+
+    </div>
+
+    <p>Adult animal reference ranges at rest.</p>
+
+</div>
+
+
+    <!-- VITAL PARAMETERS -->
+    <h3>📊 Enter Vital Parameters</h3>
+
+    <div class="vs-input-grid">
+
+       
+<div class="vs-parameter-card">
+    <span>🌡️</span>
+    <h4>Body Temperature</h4>
+
+    <input type="number" id="vsTemperature"
+           placeholder="Enter temperature" step="0.1">
+
+    <select id="vsTempUnit">
+        <option value="C">Celsius (°C)</option>
+        <option value="F">Fahrenheit (°F)</option>
+    </select>
+
+    <small>Enter the measured body temperature</small>
+</div>
+
+
+        <div class="vs-parameter-card">
+            <span>❤️</span>
+            <h4>Heart Rate</h4>
+            <input type="number" id="vsHeartRate"
+                   placeholder="e.g. 90">
+            <small>Beats / minute (BPM)</small>
+        </div>
+
+        <div class="vs-parameter-card">
+            <span>🫁</span>
+            <h4>Respiratory Rate</h4>
+            <input type="number" id="vsRespRate"
+                   placeholder="e.g. 25">
+            <small>Breaths / minute</small>
+        </div>
+
+    </div>
+
+    <button onclick="calculateVitalSigns()">
+        Analyse Vital Signs
+    </button>
+
+    <!-- VISUAL MONITOR -->
+    <div id="vsMonitor" style="display:none;">
+
+        <h3>📈 Vital Signs Monitor</h3>
+
+        <div class="vs-gauge-grid">
+
+            <div class="vs-gauge-card">
+                <h4>🌡️ Temperature</h4>
+                <div class="vs-gauge" id="vsTempGauge">
+                    <div class="vs-gauge-value"
+                         id="vsTempValue">--</div>
+                </div>
+                <p id="vsTempStatus">Awaiting reading</p>
+                <small id="vsTempRange"></small>
+            </div>
+
+            <div class="vs-gauge-card">
+                <h4>❤️ Heart Rate</h4>
+                <div class="vs-gauge" id="vsHeartGauge">
+                    <div class="vs-gauge-value"
+                         id="vsHeartValue">--</div>
+                </div>
+                <p id="vsHeartStatus">Awaiting reading</p>
+                <small id="vsHeartRange"></small>
+            </div>
+
+            <div class="vs-gauge-card">
+                <h4>🫁 Respiratory Rate</h4>
+                <div class="vs-gauge" id="vsRespGauge">
+                    <div class="vs-gauge-value"
+                         id="vsRespValue">--</div>
+                </div>
+                <p id="vsRespStatus">Awaiting reading</p>
+                <small id="vsRespRange"></small>
+            </div>
+
+        </div>
+
+        <!-- FINAL ASSESSMENT -->
+        <div id="vsFinalAssessment"></div>
+
+    </div>
+
+    <p class="vs-disclaimer">
+        Reference ranges are approximate and may vary with age,
+        breed, physiological status and clinical condition.
+        Interpret readings alongside a complete veterinary examination.
+    </p>
+
+    <button onclick="goHomeAll()">🏠 Back to Home</button>
+
+</div>
+
+
 <details class="accordion">
 
 <summary>📚 References Used</summary>

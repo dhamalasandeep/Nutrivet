@@ -3158,11 +3158,15 @@ function goHomeAll() {
     const drugPage = document.getElementById("drugPage");
     const nutritionSection = document.getElementById("nutritionSection");
     const doseCalculator = document.getElementById("doseCalculatorSection");
+    const bcsSection = document.getElementById("bcsCalculatorSection");
+    const vitalSignsSection = document.getElementById("vitalSignsSection");
 
     if (vaccinePage) vaccinePage.style.display = "none";
     if (drugPage) drugPage.style.display = "none";
     if (nutritionSection) nutritionSection.style.display = "none";
     if (doseCalculator) doseCalculator.style.display = "none";
+    if (bcsSection) bcsSection.style.display = "none";
+    if (vitalSignsSection) vitalSignsSection.style.display = "none";
 
     document.querySelectorAll(".container").forEach(function (container) {
         container.style.display = "block";
@@ -3255,3 +3259,305 @@ function calculateDose() {
         </div>
     `;
 }
+
+function openBCSCalculator() {
+
+    document.querySelectorAll(".container").forEach(function (container) {
+        container.style.display = "none";
+    });
+
+    document.getElementById("vaccinePage").style.display = "none";
+    document.getElementById("drugPage").style.display = "none";
+    document.getElementById("doseCalculatorSection").style.display = "none";
+
+    document.getElementById("bcsCalculatorSection").style.display = "block";
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+
+
+
+function calculateBCS() {
+
+    const species = document.getElementById("bcsSpecies").value;
+    const score = Number(document.getElementById("bcsScore").value);
+    const result = document.getElementById("bcsResult");
+
+    if (!Number.isInteger(score) || score < 1 || score > 9) {
+        result.innerHTML = "<p style='color:red;'>Please select a valid BCS score.</p>";
+        return;
+    }
+
+    let category = "";
+    let interpretation = "";
+    let examination = "";
+
+    if (score <= 3) {
+        category = "Underweight";
+        interpretation = "The animal has insufficient body fat. Assess nutritional intake and investigate possible underlying disease.";
+
+    } else if (score <= 5) {
+        category = "Ideal";
+        interpretation = "The animal is within the ideal body condition range. Maintain balanced nutrition and regular activity.";
+
+    } else if (score <= 7) {
+        category = "Overweight";
+        interpretation = "Excess body fat is present. Review calorie intake and consider a supervised weight-management plan.";
+
+    } else {
+        category = "Obese";
+        interpretation = "Marked excess body fat is present. Veterinary assessment and supervised weight management are recommended.";
+    }
+
+    if (species === "Dog") {
+        examination = "Palpate the ribs, assess the waist from above and check the abdominal tuck from the side.";
+    } else {
+        examination = "Palpate the ribs, assess the waist and examine the abdominal fat pad.";
+    }
+
+    result.innerHTML = `
+        <div class="result-card">
+            <h3>BCS Assessment Result</h3>
+            <p><strong>Species:</strong> ${species}</p>
+            <p><strong>BCS Score:</strong> ${score}/9</p>
+            <p><strong>Category:</strong>
+<span class="bcs-category">${category}</span></p>
+            <p><strong>Interpretation:</strong><br>${interpretation}</p>
+            <p><strong>Clinical Examination:</strong><br>${examination}</p>
+            <small>Use visual inspection and palpation together. BCS is not a substitute for a complete veterinary examination.</small>
+        </div>
+    `;
+}
+function openVitalSigns() {
+
+    document.querySelectorAll(".container").forEach(function(container) {
+        container.style.display = "none";
+    });
+
+    document.getElementById("vaccinePage").style.display = "none";
+    document.getElementById("drugPage").style.display = "none";
+    document.getElementById("doseCalculatorSection").style.display = "none";
+    document.getElementById("bcsCalculatorSection").style.display = "none";
+
+    document.getElementById("vitalSignsSection").style.display = "block";
+    updateVSAnimal();
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+// VITAL SIGNS REFERENCE DATA - ADULT ANIMALS
+const vitalSignsRanges = {
+
+    Dog: {
+        temp: [37.5, 39.2],
+        heart: [70, 120],
+        resp: [10, 30],
+        icon: "🐕"
+    },
+
+    Cat: {
+        temp: [38.1, 39.2],
+        heart: [120, 140],
+        resp: [20, 30],
+        icon: "🐈"
+    },
+
+    Cattle: {
+        temp: [38.0, 39.3],
+        heart: [40, 80],
+        resp: [12, 36],
+        icon: "🐄"
+    },
+
+    Buffalo: {
+        temp: [37.8, 39.0],
+        heart: [42, 70],
+        resp: [10, 24],
+        icon: "🐃"
+    },
+
+    Sheep: {
+        temp: [38.3, 39.9],
+        heart: [60, 120],
+        resp: [12, 72],
+        icon: "🐑"
+    },
+
+    Goat: {
+        temp: [38.5, 39.7],
+        heart: [70, 110],
+        resp: [15, 40],
+        icon: "🐐"
+    },
+
+    Horse: {
+        temp: [37.2, 38.2],
+        heart: [28, 44],
+        resp: [8, 15],
+        icon: "🐎"
+    }
+};
+
+
+// UPDATE ANIMAL VISUAL
+function updateVSAnimal() {
+
+    const species = document.getElementById("vsSpecies").value;
+    const animal = vitalSignsRanges[species];
+
+    document.getElementById("vsAnimalIcon").textContent = animal.icon;
+    document.getElementById("vsAnimalLabel").textContent = species;
+    // UPDATE NORMAL REFERENCE RANGE PREVIEW
+
+document.getElementById("vsRefTemp").textContent =
+    `${animal.temp[0]} – ${animal.temp[1]}`;
+
+document.getElementById("vsRefHeart").textContent =
+    `${animal.heart[0]} – ${animal.heart[1]}`;
+
+document.getElementById("vsRefResp").textContent =
+    `${animal.resp[0]} – ${animal.resp[1]}`;
+
+    document.getElementById("vsFinalAssessment").innerHTML = "";
+}
+
+
+// CHECK PARAMETER STATUS
+function getVSStatus(value, range) {
+
+    if (value < range[0]) return "Low";
+    if (value > range[1]) return "High";
+
+    return "Normal";
+}
+
+
+// UPDATE VISUAL GAUGE
+function updateVSGauge(gaugeId, valueId, statusId, rangeId, value, range, unit) {
+
+    const status = getVSStatus(value, range);
+
+    const gauge = document.getElementById(gaugeId);
+    const valueElement = document.getElementById(valueId);
+    const statusElement = document.getElementById(statusId);
+    const rangeElement = document.getElementById(rangeId);
+
+    valueElement.textContent = value + " " + unit;
+    statusElement.textContent = status;
+    rangeElement.textContent = "Normal: " + range[0] + " - " + range[1];
+
+    const colors = {
+        Low: "#3182ce",
+        Normal: "#16a34a",
+        High: "#dc2626"
+    };
+
+    statusElement.style.color = colors[status];
+    statusElement.style.fontWeight = "bold";
+
+    const min = range[0] * 0.7;
+    const max = range[1] * 1.3;
+
+    let percentage = ((value - min) / (max - min)) * 100;
+    percentage = Math.max(0, Math.min(100, percentage));
+
+    gauge.style.setProperty("--gauge-progress", percentage + "%");
+    gauge.style.setProperty("--gauge-color", colors[status]);
+
+    return status;
+}
+
+
+// CALCULATE VITAL SIGNS
+function calculateVitalSigns() {
+
+    const species = document.getElementById("vsSpecies").value;
+
+    const rawTemperature = Number(document.getElementById("vsTemperature").value);
+
+const tempUnit = document.getElementById("vsTempUnit").value;
+
+const temperature = tempUnit === "F"
+    ? (rawTemperature - 32) * 5 / 9
+    : rawTemperature;
+    const heartRate = Number(document.getElementById("vsHeartRate").value);
+    const respRate = Number(document.getElementById("vsRespRate").value);
+
+    const result = document.getElementById("vsFinalAssessment");
+
+    if (
+        document.getElementById("vsTemperature").value === "" ||
+        document.getElementById("vsHeartRate").value === "" ||
+        document.getElementById("vsRespRate").value === "" ||
+        !Number.isFinite(temperature) ||
+        !Number.isFinite(heartRate) ||
+        !Number.isFinite(respRate) ||
+        rawTemperature <= 0 ||
+        heartRate <= 0 ||
+        respRate <= 0 ||
+        !Number.isInteger(heartRate) ||
+        !Number.isInteger(respRate)
+    ) {
+        result.innerHTML = "<p style='color:red;'>Please enter valid readings for all three parameters.</p>";
+        document.getElementById("vsMonitor").style.display = "block";
+        return;
+    }
+
+    const ranges = vitalSignsRanges[species];
+
+    const tempStatus = updateVSGauge(
+        "vsTempGauge", "vsTempValue", "vsTempStatus",
+        "vsTempRange", temperature, ranges.temp, "°C"
+    );
+    document.getElementById("vsTempValue").textContent =
+    `${temperature.toFixed(1)} °C / ${((temperature * 9/5) + 32).toFixed(1)} °F`;
+
+    const heartStatus = updateVSGauge(
+        "vsHeartGauge", "vsHeartValue", "vsHeartStatus",
+        "vsHeartRange", heartRate, ranges.heart, "BPM"
+    );
+
+    const respStatus = updateVSGauge(
+        "vsRespGauge", "vsRespValue", "vsRespStatus",
+        "vsRespRange", respRate, ranges.resp, "/min"
+    );
+
+    const statuses = [tempStatus, heartStatus, respStatus];
+
+    const abnormalCount = statuses.filter(s => s !== "Normal").length;
+
+    let assessment = "";
+    let assessmentColor = "";
+
+    if (abnormalCount === 0) {
+        assessment = "All recorded parameters are within the selected reference ranges.";
+        assessmentColor = "#16a34a";
+    } else {
+        assessment = abnormalCount + " parameter(s) are outside the selected reference ranges. Further clinical assessment is recommended.";
+        assessmentColor = "#dc2626";
+    }
+
+    const animalName = document.getElementById("vsAnimalName").value.trim();
+
+    result.innerHTML = `
+        <div class="vs-assessment-card">
+            <h3>Clinical Assessment</h3>
+            <p><strong>Animal:</strong> ${animalName || species}</p>
+            <p style="color:${assessmentColor};font-weight:bold;">
+                ${assessment}
+            </p>
+            <small>Interpret results according to the animal's age,
+            breed, activity, environment and clinical condition.</small>
+        </div>
+    `;
+
+    document.getElementById("vsMonitor").style.display = "block";
+}
+

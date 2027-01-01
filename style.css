@@ -917,3 +917,260 @@ font-size:16px;
         gap: 8px;
     }
 }
+
+/* =================================
+   VITAL SIGNS MONITOR
+================================= */
+
+#vitalSignsSection {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 25px;
+}
+
+
+.vs-animal-display {
+    text-align: center;
+    padding: 30px 20px;
+    margin: 25px 0;
+    background: linear-gradient(135deg, #e3f2ff, #f7fbff);
+    border: 1px solid #d4e8fa;
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(40, 120, 190, 0.08);
+}
+
+#vsAnimalIcon {
+    width: 115px;
+    height: 115px;
+    margin: 0 auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 50%;
+    font-size: 75px;
+    box-shadow: 0 5px 18px rgba(0, 80, 150, 0.12);
+}
+
+.vs-animal-display h3 {
+    font-size: 23px;
+    color: #1769aa;
+    margin: 10px 0 5px;
+}
+
+.vs-animal-display p {
+    color: #64748b;
+    margin: 5px;
+}
+
+
+.vs-input-grid,
+.vs-gauge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 20px 0;
+}
+
+.vs-parameter-card,
+.vs-gauge-card {
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #dceaf5;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 14px rgba(30, 100, 150, 0.07);
+}
+
+.vs-parameter-card > span {
+    font-size: 32px;
+}
+
+.vs-parameter-card input,
+.vs-parameter-card select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cbddea;
+    border-radius: 9px;
+    box-sizing: border-box;
+}
+
+.vs-parameter-card small {
+    color: #64748b;
+}
+
+.vs-gauge-card h4 {
+    color: #334155;
+    min-height: 24px;
+}
+
+/* CIRCULAR VISUAL GAUGE */
+
+.vs-gauge {
+    width: 145px;
+    height: 145px;
+    margin: 18px auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: conic-gradient(
+        var(--gauge-color, #94a3b8) var(--gauge-progress, 0%),
+        #e8eef5 0
+    );
+
+    position: relative;
+}
+
+.vs-gauge::before {
+    content: "";
+    position: absolute;
+    width: 112px;
+    height: 112px;
+    background: white;
+    border-radius: 50%;
+}
+
+.vs-gauge-value {
+    position: relative;
+    z-index: 1;
+    font-size: 17px;
+    font-weight: bold;
+    color: #26374a;
+}
+
+.vs-gauge-card p {
+    font-weight: bold;
+    margin: 8px;
+}
+
+.vs-gauge-card small {
+    color: #64748b;
+}
+
+/* FINAL ASSESSMENT */
+
+.vs-assessment-card {
+    margin-top: 25px;
+    padding: 22px;
+    border-radius: 14px;
+    background: #f0f7ff;
+    border-left: 5px solid #2878d0;
+}
+
+.vs-disclaimer {
+    margin-top: 25px;
+    padding: 12px;
+    background: #fff8e8;
+    border-radius: 10px;
+    color: #765b22;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .vs-input-grid,
+    .vs-gauge-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #vitalSignsSection {
+        padding: 15px;
+    }
+
+    .vs-gauge {
+        width: 135px;
+        height: 135px;
+    }
+
+    .vs-gauge::before {
+        width: 105px;
+        height: 105px;
+    }
+}
+
+/* VITAL SIGN GAUGE ENHANCEMENT */
+
+.vs-gauge {
+    transition: background 0.4s ease, transform 0.3s ease;
+}
+
+.vs-gauge-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease;
+    box-shadow: 0 8px 22px rgba(40, 120, 190, 0.13);
+}
+
+.vs-gauge-card p {
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    background: #f1f5f9;
+}
+
+.vs-gauge-card small {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+}
+
+/* NORMAL REFERENCE RANGE PREVIEW */
+
+.vs-reference-preview {
+    margin: 22px 0;
+    padding: 22px;
+    background: #f4f9ff;
+    border: 1px solid #d9e9f8;
+    border-radius: 16px;
+}
+
+.vs-reference-preview h3 {
+    color: #1769aa;
+    margin-bottom: 18px;
+}
+
+.vs-reference-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.vs-reference-grid > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 18px 10px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e0ebf5;
+    text-align: center;
+}
+
+.vs-reference-grid strong {
+    font-size: 21px;
+    color: #1769aa;
+}
+
+.vs-reference-grid small {
+    color: #64748b;
+}
+
+.vs-reference-preview > p {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .vs-reference-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
